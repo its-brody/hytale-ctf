@@ -1,0 +1,1 @@
+{"Model": "NPC/Bobe/Foot.blockymodel", "Texture": "NPC/Bobe/Red.png", "EyeHeight": 0.1, "HitBox": {"Min": {"X": -0.25, "Y": 0, "Z": -0.25}, "Max": {"X": 0.25, "Y": 0.21, "Z": 0.25}}, "Light": {"Color": "#f86", "Radius": 3}}

@@ -1,0 +1,45 @@
+Group { Anchor: (Width: 850, Height: 580); Background: #101c2c; LayoutMode: Top; Padding: (Horizontal: 25);
+Group { Anchor: (Height: 15); }Label #Mark { Anchor: (Height: 32); Style: (FontSize: 14, TextColor: #ffcf77, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: "BOBE:CTF     /     BUILDING PLOTS"; }
+Label #Heading { Anchor: (Height: 50); Style: (FontSize: 30, TextColor: #f8fafc, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; }
+Label #Context { Anchor: (Height: 44); Style: (FontSize: 15, TextColor: #bed1e2, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; }
+Group { Anchor: (Height: 56); LayoutMode: Top; Group #Instructions { Visible: false; LayoutMode: Top; Anchor: (Height: 56);
+Label { Anchor: (Height: 42); Style: (FontSize: 16, TextColor: #ffcf77, HorizontalAlignment: Center, VerticalAlignment: Center); Text: "Build with either block. Each team gets its own colour."; }
+} TextField #Entry { Anchor: (Height: 40); Background: #233752; Padding: (Horizontal: 12); Style: (FontSize: 17, TextColor: #ffffff); MaxLength: 48; } }
+Group { Anchor: (Height: 54); LayoutMode: Left;
+Group { Anchor: (Width: 400); Button #W0 { Visible: false; Anchor: (Width: 390, Height: 46); Background: #216557; Group #W0Flash { Anchor: (Full: 0); Visible: false; Background: #cea451; HitTestVisible: false; } ItemIcon #W0A { Visible: false; Anchor: (Left: 12, Top: 3, Width: 40, Height: 40); HitTestVisible: false; } ItemIcon #W0B { Visible: false; Anchor: (Right: 12, Top: 3, Width: 40, Height: 40); HitTestVisible: false; } Label #W0Text { Anchor: (Height: 46); Style: (FontSize: 16, TextColor: #ffffff, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; }
+} }
+Group { Anchor: (Width: 400); Button #W1 { Visible: false; Anchor: (Width: 390, Height: 46); Background: #254365; Group #W1Flash { Anchor: (Full: 0); Visible: false; Background: #cea451; HitTestVisible: false; } ItemIcon #W1A { Visible: false; Anchor: (Left: 12, Top: 3, Width: 40, Height: 40); HitTestVisible: false; } ItemIcon #W1B { Visible: false; Anchor: (Right: 12, Top: 3, Width: 40, Height: 40); HitTestVisible: false; } Label #W1Text { Anchor: (Height: 46); Style: (FontSize: 16, TextColor: #ffffff, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; }
+} }
+}
+Group { Anchor: (Height: 54); LayoutMode: Left;
+Group { Anchor: (Width: 400); Button #W2 { Visible: false; Anchor: (Width: 390, Height: 46); Background: #2c4966; Group #W2Flash { Anchor: (Full: 0); Visible: false; Background: #cea451; HitTestVisible: false; } ItemIcon #W2A { Visible: false; Anchor: (Left: 12, Top: 3, Width: 40, Height: 40); HitTestVisible: false; } ItemIcon #W2B { Visible: false; Anchor: (Right: 12, Top: 3, Width: 40, Height: 40); HitTestVisible: false; } Label #W2Text { Anchor: (Height: 46); Style: (FontSize: 16, TextColor: #ffffff, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; }
+} }
+Group { Anchor: (Width: 400); Button #W3 { Visible: false; Anchor: (Width: 390, Height: 46); Background: #2c4966; Group #W3Flash { Anchor: (Full: 0); Visible: false; Background: #cea451; HitTestVisible: false; } ItemIcon #W3A { Visible: false; Anchor: (Left: 12, Top: 3, Width: 40, Height: 40); HitTestVisible: false; } ItemIcon #W3B { Visible: false; Anchor: (Right: 12, Top: 3, Width: 40, Height: 40); HitTestVisible: false; } Label #W3Text { Anchor: (Height: 46); Style: (FontSize: 16, TextColor: #ffffff, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; }
+} }
+}
+Group { Anchor: (Height: 54); LayoutMode: Left;
+Group { Anchor: (Width: 400); Button #W4 { Visible: false; Anchor: (Width: 390, Height: 46); Background: #2c4966; Group #W4Flash { Anchor: (Full: 0); Visible: false; Background: #cea451; HitTestVisible: false; } ItemIcon #W4A { Visible: false; Anchor: (Left: 12, Top: 3, Width: 40, Height: 40); HitTestVisible: false; } ItemIcon #W4B { Visible: false; Anchor: (Right: 12, Top: 3, Width: 40, Height: 40); HitTestVisible: false; } Label #W4Text { Anchor: (Height: 46); Style: (FontSize: 16, TextColor: #ffffff, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; }
+} }
+Group { Anchor: (Width: 400); Button #W5 { Visible: false; Anchor: (Width: 390, Height: 46); Background: #2c4966; Group #W5Flash { Anchor: (Full: 0); Visible: false; Background: #cea451; HitTestVisible: false; } ItemIcon #W5A { Visible: false; Anchor: (Left: 12, Top: 3, Width: 40, Height: 40); HitTestVisible: false; } ItemIcon #W5B { Visible: false; Anchor: (Right: 12, Top: 3, Width: 40, Height: 40); HitTestVisible: false; } Label #W5Text { Anchor: (Height: 46); Style: (FontSize: 16, TextColor: #ffffff, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; }
+} }
+}
+Group { Anchor: (Height: 54); LayoutMode: Left;
+Group { Anchor: (Width: 400); Button #W6 { Visible: false; Anchor: (Width: 390, Height: 46); Background: #743a47; Group #W6Flash { Anchor: (Full: 0); Visible: false; Background: #cea451; HitTestVisible: false; } ItemIcon #W6A { Visible: false; Anchor: (Left: 12, Top: 3, Width: 40, Height: 40); HitTestVisible: false; } ItemIcon #W6B { Visible: false; Anchor: (Right: 12, Top: 3, Width: 40, Height: 40); HitTestVisible: false; } Label #W6Text { Anchor: (Height: 46); Style: (FontSize: 16, TextColor: #ffffff, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; }
+} }
+Group { Anchor: (Width: 400); Button #W7 { Visible: false; Anchor: (Width: 390, Height: 46); Background: #2c4966; Group #W7Flash { Anchor: (Full: 0); Visible: false; Background: #cea451; HitTestVisible: false; } ItemIcon #W7A { Visible: false; Anchor: (Left: 12, Top: 3, Width: 40, Height: 40); HitTestVisible: false; } ItemIcon #W7B { Visible: false; Anchor: (Right: 12, Top: 3, Width: 40, Height: 40); HitTestVisible: false; } Label #W7Text { Anchor: (Height: 46); Style: (FontSize: 16, TextColor: #ffffff, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; }
+} }
+}
+Label #Status { Anchor: (Height: 44); Style: (FontSize: 15, TextColor: #ffcf77, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; }
+Group { Anchor: (Height: 54); LayoutMode: Left;
+Group { Anchor: (Width: 400); Button #W8 { Visible: false; Anchor: (Width: 390, Height: 46); Background: #283c54; Group #W8Flash { Anchor: (Full: 0); Visible: false; Background: #cea451; HitTestVisible: false; } Label #W8Text { Anchor: (Height: 46); Style: (FontSize: 16, TextColor: #ffffff, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; }
+} }
+Group { Anchor: (Width: 400); Button #W9 { Visible: false; Anchor: (Width: 390, Height: 46); Background: #283c54; Group #W9Flash { Anchor: (Full: 0); Visible: false; Background: #cea451; HitTestVisible: false; } Label #W9Text { Anchor: (Height: 46); Style: (FontSize: 16, TextColor: #ffffff, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; }
+} }
+}
+Group { Anchor: (Height: 54); LayoutMode: Left;
+Group { Anchor: (Width: 400); Button #W10 { Visible: false; Anchor: (Width: 390, Height: 46); Background: #34455c; Group #W10Flash { Anchor: (Full: 0); Visible: false; Background: #cea451; HitTestVisible: false; } Label #W10Text { Anchor: (Height: 46); Style: (FontSize: 16, TextColor: #ffffff, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; }
+} }
+Group { Anchor: (Width: 400); Button #W11 { Visible: false; Anchor: (Width: 390, Height: 46); Background: #16735d; Group #W11Flash { Anchor: (Full: 0); Visible: false; Background: #cea451; HitTestVisible: false; } Label #W11Text { Anchor: (Height: 46); Style: (FontSize: 16, TextColor: #ffffff, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; }
+} }
+}
+}

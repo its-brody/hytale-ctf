@@ -1,0 +1,50 @@
+Group { LayoutMode: Top; Background: #101c2c; Anchor: (Width: 820, Height: 620);
+Group { LayoutMode: Top; Background: (TexturePath: "BobePeak.png"); Anchor: (Height: 104); Padding: (Top: 10);
+Label  { Anchor: (Height: 48, Width: 820); Style: (FontSize: 29, RenderBold: true, TextColor: #ffdc95, HorizontalAlignment: Center, VerticalAlignment: Center); Text: "Round overview"; }
+Label #Summary { Anchor: (Height: 32, Width: 820); Style: (FontSize: 16, RenderBold: true, TextColor: #e0edf9, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; }
+}
+Group { LayoutMode: Left; Anchor: (Height: 41); Background: #192d43;
+Label  { Anchor: (Height: 41, Width: 212); Style: (FontSize: 15, RenderBold: true, TextColor: #8ee0ca, HorizontalAlignment: Center, VerticalAlignment: Center); Text: "Teams"; }
+Label #Value0 { Anchor: (Height: 41, Width: 608); Style: (FontSize: 16, RenderBold: true, TextColor: #edf4fc, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; }
+}
+Group { LayoutMode: Left; Anchor: (Height: 41); Background: #14253a;
+Label  { Anchor: (Height: 41, Width: 212); Style: (FontSize: 15, RenderBold: true, TextColor: #8ee0ca, HorizontalAlignment: Center, VerticalAlignment: Center); Text: "Combat"; }
+Label #Value1 { Anchor: (Height: 41, Width: 608); Style: (FontSize: 16, RenderBold: true, TextColor: #edf4fc, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; }
+}
+Group { LayoutMode: Left; Anchor: (Height: 41); Background: #192d43;
+Label  { Anchor: (Height: 41, Width: 212); Style: (FontSize: 15, RenderBold: true, TextColor: #8ee0ca, HorizontalAlignment: Center, VerticalAlignment: Center); Text: "Flag tracking"; }
+Label #Value2 { Anchor: (Height: 41, Width: 608); Style: (FontSize: 16, RenderBold: true, TextColor: #edf4fc, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; }
+}
+Group { LayoutMode: Left; Anchor: (Height: 41); Background: #14253a;
+Label  { Anchor: (Height: 41, Width: 212); Style: (FontSize: 15, RenderBold: true, TextColor: #8ee0ca, HorizontalAlignment: Center, VerticalAlignment: Center); Text: "Timers"; }
+Label #Value3 { Anchor: (Height: 41, Width: 608); Style: (FontSize: 16, RenderBold: true, TextColor: #edf4fc, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; }
+}
+Group { LayoutMode: Left; Anchor: (Height: 41); Background: #192d43;
+Label  { Anchor: (Height: 41, Width: 212); Style: (FontSize: 15, RenderBold: true, TextColor: #8ee0ca, HorizontalAlignment: Center, VerticalAlignment: Center); Text: "Arena"; }
+Label #Value4 { Anchor: (Height: 41, Width: 608); Style: (FontSize: 16, RenderBold: true, TextColor: #edf4fc, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; }
+}
+Group { LayoutMode: Left; Anchor: (Height: 41); Background: #14253a;
+Label  { Anchor: (Height: 41, Width: 212); Style: (FontSize: 15, RenderBold: true, TextColor: #8ee0ca, HorizontalAlignment: Center, VerticalAlignment: Center); Text: "Flag placement"; }
+Label #Value5 { Anchor: (Height: 41, Width: 608); Style: (FontSize: 16, RenderBold: true, TextColor: #edf4fc, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; }
+}
+Group { LayoutMode: Left; Anchor: (Height: 41); Background: #192d43;
+Label  { Anchor: (Height: 41, Width: 212); Style: (FontSize: 15, RenderBold: true, TextColor: #8ee0ca, HorizontalAlignment: Center, VerticalAlignment: Center); Text: "Red / Blue forts"; }
+Label #Value6 { Anchor: (Height: 41, Width: 608); Style: (FontSize: 16, RenderBold: true, TextColor: #edf4fc, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; }
+}
+Group { LayoutMode: Left; Anchor: (Height: 41); Background: #14253a;
+Label  { Anchor: (Height: 41, Width: 212); Style: (FontSize: 15, RenderBold: true, TextColor: #8ee0ca, HorizontalAlignment: Center, VerticalAlignment: Center); Text: "Starting kit"; }
+Label #Value7 { Anchor: (Height: 41, Width: 608); Style: (FontSize: 16, RenderBold: true, TextColor: #edf4fc, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; }
+}
+Group { LayoutMode: Left; Anchor: (Height: 41); Background: #192d43;
+Label  { Anchor: (Height: 41, Width: 212); Style: (FontSize: 15, RenderBold: true, TextColor: #8ee0ca, HorizontalAlignment: Center, VerticalAlignment: Center); Text: "Inventory"; }
+Label #Value8 { Anchor: (Height: 41, Width: 608); Style: (FontSize: 16, RenderBold: true, TextColor: #edf4fc, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; }
+}
+Group { LayoutMode: Left; Anchor: (Height: 41); Background: #14253a;
+Label  { Anchor: (Height: 41, Width: 212); Style: (FontSize: 15, RenderBold: true, TextColor: #8ee0ca, HorizontalAlignment: Center, VerticalAlignment: Center); Text: "After the match"; }
+Label #Value9 { Anchor: (Height: 41, Width: 608); Style: (FontSize: 16, RenderBold: true, TextColor: #edf4fc, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; }
+}
+Label #Info { Anchor: (Height: 36); Style: (FontSize: 14, RenderBold: true, TextColor: #91d9cb, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; }
+Group { LayoutMode: Left; Anchor: (Height: 48); Group { Anchor: (Width: 292); }
+Button #Exit { Anchor: (Width: 236, Height: 48); Background: #18775f; Group #ExitFlash { Anchor: (Full: 0); Background: #cea451; Visible: false; HitTestVisible: false; }
+Label #ExitText { Anchor: (Height: 48); Style: (FontSize: 16, RenderBold: true, TextColor: #ffffff, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; HitTestVisible: false; }
+} } }

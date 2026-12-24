@@ -1,0 +1,22 @@
+{
+  "TranslationProperties": {
+    "Name": "Blue team flag",
+    "Description": "Right-click solid ground to establish your base."
+  },
+  "Icon": "Icons/ItemsGenerated/PlantBlue.png",
+  "Model": "Items/Bobe/Plant.blockymodel",
+  "Texture": "NPC/Bobe/Blue.png",
+  "MaxStack": 1,
+  "Interactions": {
+    "Secondary": {
+      "Interactions": [
+        {
+          "Type": "BobeEcho"
+        }
+      ]
+    }
+  },
+  "UsePlayerAnimations": false,
+  "PlayerAnimationsId": "Item",
+  "Scale": 0.62
+}

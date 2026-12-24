@@ -1,0 +1,104 @@
+Group { Anchor: (Right: 18, Top: 96, Width: 368, Height: 368); LayoutMode: Top; Group { Anchor: (Height: 4); Background: #e6bd75; }
+Group { Anchor: (Height: 50); LayoutMode: Top; Background: (TexturePath: "BobePeak.png");
+Label #Match { Anchor: (Height: 50); Style: (FontSize: 16, TextColor: #fff1c7, RenderBold: true, VerticalAlignment: Center, HorizontalAlignment: Center); Text: ""; }
+} Group { Anchor: (Height: 41); Background: #572535(0.82); LayoutMode: Top; Label #R { Anchor: (Height: 41); Style: (FontSize: 17, TextColor: #ffb2ad, RenderBold: true, VerticalAlignment: Center, HorizontalAlignment: Center); Text: ""; }
+} Group { Anchor: (Height: 41); Background: #193f6b(0.86); LayoutMode: Top; Label #B { Anchor: (Height: 41); Style: (FontSize: 17, TextColor: #a6ddff, RenderBold: true, VerticalAlignment: Center, HorizontalAlignment: Center); Text: ""; }
+}Group #GoalBand { Visible: false; Anchor: (Height: 43); Background: #0c192c(0.93); Label #Goal { Anchor: (Height: 43); Style: (FontSize: 17, TextColor: #8ae6ce, RenderBold: true, VerticalAlignment: Center, HorizontalAlignment: Center); Text: ""; } }
+Group #Wait { Visible: false; Anchor: (Height: 6); Background: #243754; LayoutMode: Left; Group { Anchor: (Width: 8); } Group #Wait0 { Anchor: (Width: 11, Height: 6); Background: #76e6c9; } Group #Wait1 { Anchor: (Width: 11, Height: 6); Background: #76e6c9; } Group #Wait2 { Anchor: (Width: 11, Height: 6); Background: #76e6c9; } Group #Wait3 { Anchor: (Width: 11, Height: 6); Background: #76e6c9; } Group #Wait4 { Anchor: (Width: 11, Height: 6); Background: #76e6c9; } Group #Wait5 { Anchor: (Width: 11, Height: 6); Background: #76e6c9; } Group #Wait6 { Anchor: (Width: 11, Height: 6); Background: #76e6c9; } Group #Wait7 { Anchor: (Width: 11, Height: 6); Background: #76e6c9; } Group #Wait8 { Anchor: (Width: 11, Height: 6); Background: #76e6c9; } Group #Wait9 { Anchor: (Width: 11, Height: 6); Background: #76e6c9; } Group #Wait10 { Anchor: (Width: 11, Height: 6); Background: #76e6c9; } Group #Wait11 { Anchor: (Width: 11, Height: 6); Background: #76e6c9; } Group #Wait12 { Anchor: (Width: 11, Height: 6); Background: #76e6c9; } Group #Wait13 { Anchor: (Width: 11, Height: 6); Background: #76e6c9; } Group #Wait14 { Anchor: (Width: 11, Height: 6); Background: #76e6c9; } Group #Wait15 { Anchor: (Width: 11, Height: 6); Background: #76e6c9; } Group #Wait16 { Anchor: (Width: 11, Height: 6); Background: #76e6c9; } Group #Wait17 { Anchor: (Width: 11, Height: 6); Background: #76e6c9; } Group #Wait18 { Anchor: (Width: 11, Height: 6); Background: #76e6c9; } Group #Wait19 { Anchor: (Width: 11, Height: 6); Background: #76e6c9; } Group #Wait20 { Anchor: (Width: 11, Height: 6); Background: #76e6c9; } Group #Wait21 { Anchor: (Width: 11, Height: 6); Background: #76e6c9; } Group #Wait22 { Anchor: (Width: 11, Height: 6); Background: #76e6c9; } Group #Wait23 { Anchor: (Width: 11, Height: 6); Background: #76e6c9; } Group #Wait24 { Anchor: (Width: 11, Height: 6); Background: #76e6c9; } Group #Wait25 { Anchor: (Width: 11, Height: 6); Background: #76e6c9; } Group #Wait26 { Anchor: (Width: 11, Height: 6); Background: #76e6c9; } Group #Wait27 { Anchor: (Width: 11, Height: 6); Background: #76e6c9; } Group #Wait28 { Anchor: (Width: 11, Height: 6); Background: #76e6c9; } Group #Wait29 { Anchor: (Width: 11, Height: 6); Background: #76e6c9; } Group #Wait30 { Anchor: (Width: 11, Height: 6); Background: #76e6c9; } Group #Wait31 { Anchor: (Width: 11, Height: 6); Background: #76e6c9; } }
+Group #DuelPanel { Visible: false; Anchor: (Height: 145); LayoutMode: Top; Background: #101c2c(0.96); Padding: (Top: 5);
+Label  { Anchor: (Height: 25); Style: (FontSize: 15, RenderBold: true, TextColor: #ffd181, HorizontalAlignment: Center, VerticalAlignment: Center); Text: "S T A L E M A T E"; }
+Label #EnemyPool { Anchor: (Height: 28); Style: (FontSize: 18, RenderBold: true, TextColor: #ffffff, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; }
+Group { LayoutMode: Left; Anchor: (Height: 9); Group { Anchor: (Width: 14); }
+Group { Anchor: (Width: 15); Background: #35485d; Group #DuelRed0 { Anchor: (Full: 0); Background: #ff6875; } Group #DuelBlue0 { Anchor: (Full: 0); Background: #69b5ff; } } Group { Anchor: (Width: 2); }
+Group { Anchor: (Width: 15); Background: #35485d; Group #DuelRed1 { Anchor: (Full: 0); Background: #ff6875; } Group #DuelBlue1 { Anchor: (Full: 0); Background: #69b5ff; } } Group { Anchor: (Width: 2); }
+Group { Anchor: (Width: 15); Background: #35485d; Group #DuelRed2 { Anchor: (Full: 0); Background: #ff6875; } Group #DuelBlue2 { Anchor: (Full: 0); Background: #69b5ff; } } Group { Anchor: (Width: 2); }
+Group { Anchor: (Width: 15); Background: #35485d; Group #DuelRed3 { Anchor: (Full: 0); Background: #ff6875; } Group #DuelBlue3 { Anchor: (Full: 0); Background: #69b5ff; } } Group { Anchor: (Width: 2); }
+Group { Anchor: (Width: 15); Background: #35485d; Group #DuelRed4 { Anchor: (Full: 0); Background: #ff6875; } Group #DuelBlue4 { Anchor: (Full: 0); Background: #69b5ff; } } Group { Anchor: (Width: 2); }
+Group { Anchor: (Width: 15); Background: #35485d; Group #DuelRed5 { Anchor: (Full: 0); Background: #ff6875; } Group #DuelBlue5 { Anchor: (Full: 0); Background: #69b5ff; } } Group { Anchor: (Width: 2); }
+Group { Anchor: (Width: 15); Background: #35485d; Group #DuelRed6 { Anchor: (Full: 0); Background: #ff6875; } Group #DuelBlue6 { Anchor: (Full: 0); Background: #69b5ff; } } Group { Anchor: (Width: 2); }
+Group { Anchor: (Width: 15); Background: #35485d; Group #DuelRed7 { Anchor: (Full: 0); Background: #ff6875; } Group #DuelBlue7 { Anchor: (Full: 0); Background: #69b5ff; } } Group { Anchor: (Width: 2); }
+Group { Anchor: (Width: 15); Background: #35485d; Group #DuelRed8 { Anchor: (Full: 0); Background: #ff6875; } Group #DuelBlue8 { Anchor: (Full: 0); Background: #69b5ff; } } Group { Anchor: (Width: 2); }
+Group { Anchor: (Width: 15); Background: #35485d; Group #DuelRed9 { Anchor: (Full: 0); Background: #ff6875; } Group #DuelBlue9 { Anchor: (Full: 0); Background: #69b5ff; } } Group { Anchor: (Width: 2); }
+Group { Anchor: (Width: 15); Background: #35485d; Group #DuelRed10 { Anchor: (Full: 0); Background: #ff6875; } Group #DuelBlue10 { Anchor: (Full: 0); Background: #69b5ff; } } Group { Anchor: (Width: 2); }
+Group { Anchor: (Width: 15); Background: #35485d; Group #DuelRed11 { Anchor: (Full: 0); Background: #ff6875; } Group #DuelBlue11 { Anchor: (Full: 0); Background: #69b5ff; } } Group { Anchor: (Width: 2); }
+Group { Anchor: (Width: 15); Background: #35485d; Group #DuelRed12 { Anchor: (Full: 0); Background: #ff6875; } Group #DuelBlue12 { Anchor: (Full: 0); Background: #69b5ff; } } Group { Anchor: (Width: 2); }
+Group { Anchor: (Width: 15); Background: #35485d; Group #DuelRed13 { Anchor: (Full: 0); Background: #ff6875; } Group #DuelBlue13 { Anchor: (Full: 0); Background: #69b5ff; } } Group { Anchor: (Width: 2); }
+Group { Anchor: (Width: 15); Background: #35485d; Group #DuelRed14 { Anchor: (Full: 0); Background: #ff6875; } Group #DuelBlue14 { Anchor: (Full: 0); Background: #69b5ff; } } Group { Anchor: (Width: 2); }
+Group { Anchor: (Width: 15); Background: #35485d; Group #DuelRed15 { Anchor: (Full: 0); Background: #ff6875; } Group #DuelBlue15 { Anchor: (Full: 0); Background: #69b5ff; } } Group { Anchor: (Width: 2); }
+Group { Anchor: (Width: 15); Background: #35485d; Group #DuelRed16 { Anchor: (Full: 0); Background: #ff6875; } Group #DuelBlue16 { Anchor: (Full: 0); Background: #69b5ff; } } Group { Anchor: (Width: 2); }
+Group { Anchor: (Width: 15); Background: #35485d; Group #DuelRed17 { Anchor: (Full: 0); Background: #ff6875; } Group #DuelBlue17 { Anchor: (Full: 0); Background: #69b5ff; } } Group { Anchor: (Width: 2); }
+Group { Anchor: (Width: 15); Background: #35485d; Group #DuelRed18 { Anchor: (Full: 0); Background: #ff6875; } Group #DuelBlue18 { Anchor: (Full: 0); Background: #69b5ff; } } Group { Anchor: (Width: 2); }
+Group { Anchor: (Width: 15); Background: #35485d; Group #DuelRed19 { Anchor: (Full: 0); Background: #ff6875; } Group #DuelBlue19 { Anchor: (Full: 0); Background: #69b5ff; } } Group { Anchor: (Width: 2); }
+}
+Label  { Anchor: (Height: 26); Style: (FontSize: 14, RenderBold: true, TextColor: #e2ebf5, HorizontalAlignment: Center, VerticalAlignment: Center); Text: "Damage enemies to drain their shared health."; }
+Label  { Anchor: (Height: 20); Style: (FontSize: 14, RenderBold: true, TextColor: #e2ebf5, HorizontalAlignment: Center, VerticalAlignment: Center); Text: "At zero, your flag returns home."; }
+Label #DrainClock { Anchor: (Height: 26); Style: (FontSize: 14, RenderBold: true, TextColor: #ffcf87, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; }
+}
+Group #TrackBand { Visible: false; Anchor: (Height: 32); Background: #0c192c(0.93); Label #Track { Anchor: (Height: 32); Style: (FontSize: 15, TextColor: #dbdfee, RenderBold: true, VerticalAlignment: Center, HorizontalAlignment: Center); Text: ""; } }
+}
+Group { Anchor: (Top: 76, Width: 496, Height: 120); LayoutMode: Top;
+Group #Timer0 { Anchor: (Height: 53); Visible: false; Background: #0c182b(0.91); Padding: (Horizontal: 8); LayoutMode: Top; Label #Timer0Title { Anchor: (Height: 32); Style: (FontSize: 16, TextColor: #ffffff, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; } Group { Anchor: (Height: 11); LayoutMode: Left; Background: #243448;
+Group { Anchor: (Width: 16); Group #Timer0Fill0 { Anchor: (Full: 0); Background: #f05d69; } }
+Group { Anchor: (Width: 16); Group #Timer0Fill1 { Anchor: (Full: 0); Background: #f05d69; } }
+Group { Anchor: (Width: 16); Group #Timer0Fill2 { Anchor: (Full: 0); Background: #f05d69; } }
+Group { Anchor: (Width: 16); Group #Timer0Fill3 { Anchor: (Full: 0); Background: #f05d69; } }
+Group { Anchor: (Width: 16); Group #Timer0Fill4 { Anchor: (Full: 0); Background: #f05d69; } }
+Group { Anchor: (Width: 16); Group #Timer0Fill5 { Anchor: (Full: 0); Background: #f05d69; } }
+Group { Anchor: (Width: 16); Group #Timer0Fill6 { Anchor: (Full: 0); Background: #f05d69; } }
+Group { Anchor: (Width: 16); Group #Timer0Fill7 { Anchor: (Full: 0); Background: #f05d69; } }
+Group { Anchor: (Width: 16); Group #Timer0Fill8 { Anchor: (Full: 0); Background: #f05d69; } }
+Group { Anchor: (Width: 16); Group #Timer0Fill9 { Anchor: (Full: 0); Background: #f05d69; } }
+Group { Anchor: (Width: 16); Group #Timer0Fill10 { Anchor: (Full: 0); Background: #f05d69; } }
+Group { Anchor: (Width: 16); Group #Timer0Fill11 { Anchor: (Full: 0); Background: #f05d69; } }
+Group { Anchor: (Width: 16); Group #Timer0Fill12 { Anchor: (Full: 0); Background: #f05d69; } }
+Group { Anchor: (Width: 16); Group #Timer0Fill13 { Anchor: (Full: 0); Background: #f05d69; } }
+Group { Anchor: (Width: 16); Group #Timer0Fill14 { Anchor: (Full: 0); Background: #f05d69; } }
+Group { Anchor: (Width: 16); Group #Timer0Fill15 { Anchor: (Full: 0); Background: #f05d69; } }
+Group { Anchor: (Width: 16); Group #Timer0Fill16 { Anchor: (Full: 0); Background: #f05d69; } }
+Group { Anchor: (Width: 16); Group #Timer0Fill17 { Anchor: (Full: 0); Background: #f05d69; } }
+Group { Anchor: (Width: 16); Group #Timer0Fill18 { Anchor: (Full: 0); Background: #f05d69; } }
+Group { Anchor: (Width: 16); Group #Timer0Fill19 { Anchor: (Full: 0); Background: #f05d69; } }
+Group { Anchor: (Width: 16); Group #Timer0Fill20 { Anchor: (Full: 0); Background: #f05d69; } }
+Group { Anchor: (Width: 16); Group #Timer0Fill21 { Anchor: (Full: 0); Background: #f05d69; } }
+Group { Anchor: (Width: 16); Group #Timer0Fill22 { Anchor: (Full: 0); Background: #f05d69; } }
+Group { Anchor: (Width: 16); Group #Timer0Fill23 { Anchor: (Full: 0); Background: #f05d69; } }
+Group { Anchor: (Width: 16); Group #Timer0Fill24 { Anchor: (Full: 0); Background: #f05d69; } }
+Group { Anchor: (Width: 16); Group #Timer0Fill25 { Anchor: (Full: 0); Background: #f05d69; } }
+Group { Anchor: (Width: 16); Group #Timer0Fill26 { Anchor: (Full: 0); Background: #f05d69; } }
+Group { Anchor: (Width: 16); Group #Timer0Fill27 { Anchor: (Full: 0); Background: #f05d69; } }
+Group { Anchor: (Width: 16); Group #Timer0Fill28 { Anchor: (Full: 0); Background: #f05d69; } }
+Group { Anchor: (Width: 16); Group #Timer0Fill29 { Anchor: (Full: 0); Background: #f05d69; } }
+} } Group { Anchor: (Height: 6); }
+Group #Timer1 { Anchor: (Height: 53); Visible: false; Background: #0c182b(0.91); Padding: (Horizontal: 8); LayoutMode: Top; Label #Timer1Title { Anchor: (Height: 32); Style: (FontSize: 16, TextColor: #ffffff, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; } Group { Anchor: (Height: 11); LayoutMode: Left; Background: #243448;
+Group { Anchor: (Width: 16); Group #Timer1Fill0 { Anchor: (Full: 0); Background: #5babff; } }
+Group { Anchor: (Width: 16); Group #Timer1Fill1 { Anchor: (Full: 0); Background: #5babff; } }
+Group { Anchor: (Width: 16); Group #Timer1Fill2 { Anchor: (Full: 0); Background: #5babff; } }
+Group { Anchor: (Width: 16); Group #Timer1Fill3 { Anchor: (Full: 0); Background: #5babff; } }
+Group { Anchor: (Width: 16); Group #Timer1Fill4 { Anchor: (Full: 0); Background: #5babff; } }
+Group { Anchor: (Width: 16); Group #Timer1Fill5 { Anchor: (Full: 0); Background: #5babff; } }
+Group { Anchor: (Width: 16); Group #Timer1Fill6 { Anchor: (Full: 0); Background: #5babff; } }
+Group { Anchor: (Width: 16); Group #Timer1Fill7 { Anchor: (Full: 0); Background: #5babff; } }
+Group { Anchor: (Width: 16); Group #Timer1Fill8 { Anchor: (Full: 0); Background: #5babff; } }
+Group { Anchor: (Width: 16); Group #Timer1Fill9 { Anchor: (Full: 0); Background: #5babff; } }
+Group { Anchor: (Width: 16); Group #Timer1Fill10 { Anchor: (Full: 0); Background: #5babff; } }
+Group { Anchor: (Width: 16); Group #Timer1Fill11 { Anchor: (Full: 0); Background: #5babff; } }
+Group { Anchor: (Width: 16); Group #Timer1Fill12 { Anchor: (Full: 0); Background: #5babff; } }
+Group { Anchor: (Width: 16); Group #Timer1Fill13 { Anchor: (Full: 0); Background: #5babff; } }
+Group { Anchor: (Width: 16); Group #Timer1Fill14 { Anchor: (Full: 0); Background: #5babff; } }
+Group { Anchor: (Width: 16); Group #Timer1Fill15 { Anchor: (Full: 0); Background: #5babff; } }
+Group { Anchor: (Width: 16); Group #Timer1Fill16 { Anchor: (Full: 0); Background: #5babff; } }
+Group { Anchor: (Width: 16); Group #Timer1Fill17 { Anchor: (Full: 0); Background: #5babff; } }
+Group { Anchor: (Width: 16); Group #Timer1Fill18 { Anchor: (Full: 0); Background: #5babff; } }
+Group { Anchor: (Width: 16); Group #Timer1Fill19 { Anchor: (Full: 0); Background: #5babff; } }
+Group { Anchor: (Width: 16); Group #Timer1Fill20 { Anchor: (Full: 0); Background: #5babff; } }
+Group { Anchor: (Width: 16); Group #Timer1Fill21 { Anchor: (Full: 0); Background: #5babff; } }
+Group { Anchor: (Width: 16); Group #Timer1Fill22 { Anchor: (Full: 0); Background: #5babff; } }
+Group { Anchor: (Width: 16); Group #Timer1Fill23 { Anchor: (Full: 0); Background: #5babff; } }
+Group { Anchor: (Width: 16); Group #Timer1Fill24 { Anchor: (Full: 0); Background: #5babff; } }
+Group { Anchor: (Width: 16); Group #Timer1Fill25 { Anchor: (Full: 0); Background: #5babff; } }
+Group { Anchor: (Width: 16); Group #Timer1Fill26 { Anchor: (Full: 0); Background: #5babff; } }
+Group { Anchor: (Width: 16); Group #Timer1Fill27 { Anchor: (Full: 0); Background: #5babff; } }
+Group { Anchor: (Width: 16); Group #Timer1Fill28 { Anchor: (Full: 0); Background: #5babff; } }
+Group { Anchor: (Width: 16); Group #Timer1Fill29 { Anchor: (Full: 0); Background: #5babff; } }
+} } Group { Anchor: (Height: 6); }
+}

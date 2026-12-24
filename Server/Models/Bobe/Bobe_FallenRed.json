@@ -1,0 +1,1 @@
+{"Model": "NPC/Bobe/Fallen.blockymodel", "Texture": "NPC/Bobe/Red.png", "EyeHeight": 1.6, "HitBox": {"Min": {"X": -0.25, "Y": 0, "Z": -0.25}, "Max": {"X": 0.25, "Y": 3.25, "Z": 0.25}}, "AnimationSets": {"Idle": {"Animations": [{"Animation": "NPC/Bobe/Wind.blockyanim", "Looping": true, "Speed": 1.0}]}}, "Light": {"Color": "#f86", "Radius": 7}}

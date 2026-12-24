@@ -1,0 +1,1 @@
+Group #IncomingChat { Visible: false; Anchor: (Left: 20, Bottom: 118, Width: 540, Height: 42); Background: #101c2c(0.88); Padding: (Horizontal: 12); LayoutMode: Left; Label #IncomingChatText { Anchor: (Height: 42); Style: (FontSize: 16, TextColor: #ffffff, RenderBold: false, VerticalAlignment: Center); Text: ""; } }

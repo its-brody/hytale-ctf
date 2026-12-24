@@ -1,0 +1,22 @@
+{
+  "TranslationProperties": {
+    "Name": "Bridge Egg",
+    "Description": "Throw to lay team-colored glass along its flight path. One per team quantity, assigned to a random teammate."
+  },
+  "Icon": "Icons/ItemsGenerated/Veil_BridgeEgg.png",
+  "Model": "Items/Bobe/Veil_BridgeEgg.blockymodel",
+  "Texture": "Items/Bobe/BridgeEggTexture.png",
+  "MaxStack": 16,
+  "Interactions": {
+    "Secondary": {
+      "Interactions": [
+        {
+          "Type": "BobeEcho"
+        }
+      ]
+    }
+  },
+  "UsePlayerAnimations": true,
+  "PlayerAnimationsId": "Item",
+  "Scale": 0.65
+}

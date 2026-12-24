@@ -1,0 +1,33 @@
+@RailScroll = ScrollbarStyle(Spacing: 4, Size: 5, Background: #112236, Handle: #506e88, HoveredHandle: #799db7, DraggedHandle: #ffd082);
+Group { LayoutMode: Top; Background: #101c2c; Anchor: (Width: 820, Height: 620);
+Group { LayoutMode: Top; Background: (TexturePath: "BobePeak.png"); Anchor: (Height: 104); Padding: (Top: 12);
+Label #Won { Anchor: (Height: 48); Style: (FontSize: 29, TextColor: #ffdc95, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; HitTestVisible: false; }
+Group { LayoutMode: Left; Anchor: (Height: 34); Group { Anchor: (Width: 200); }Label #RedScore { Anchor: (Width: 180, Height: 34); Style: (FontSize: 20, TextColor: #ff9696, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; HitTestVisible: false; }
+Label  { Anchor: (Width: 60, Height: 34); Style: (FontSize: 16, TextColor: #abbbce, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: "VS"; HitTestVisible: false; }
+Label #BlueScore { Anchor: (Width: 180, Height: 34); Style: (FontSize: 20, TextColor: #8dcaff, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; HitTestVisible: false; }
+} }
+Group  { LayoutMode: Left; Anchor: (Height: 50); Group { Anchor: (Width: 24); }
+Label  { Anchor: (Width: 62, Height: 50); Style: (FontSize: 13, TextColor: #86d8ca, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: "RANK"; HitTestVisible: false; }
+Label  { Anchor: (Width: 210, Height: 50); Style: (FontSize: 13, TextColor: #86d8ca, RenderBold: true, VerticalAlignment: Center); Text: "PLAYER"; HitTestVisible: false; }
+Label  { Anchor: (Width: 84, Height: 50); Style: (FontSize: 13, TextColor: #86d8ca, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: "KILLS"; HitTestVisible: false; }
+Label  { Anchor: (Width: 100, Height: 50); Style: (FontSize: 13, TextColor: #86d8ca, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: "ASSISTS"; HitTestVisible: false; }
+Label  { Anchor: (Width: 94, Height: 50); Style: (FontSize: 13, TextColor: #86d8ca, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: "DEATHS"; HitTestVisible: false; }
+Label  { Anchor: (Width: 120, Height: 50); Style: (FontSize: 13, TextColor: #86d8ca, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: "CAPTURES"; HitTestVisible: false; }
+Label  { Anchor: (Width: 102, Height: 50); Style: (FontSize: 13, TextColor: #86d8ca, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: "POINTS"; HitTestVisible: false; }
+}
+Group #Rows { LayoutMode: TopScrolling; Anchor: (Height: 246); ScrollbarStyle: @RailScroll; }
+Group #EmptyRound { Anchor: (Height: 246); LayoutMode: Top; Padding: (Top: 86);
+Label #Nothing { Anchor: (Height: 36); Style: (FontSize: 21, RenderBold: true, TextColor: #ffda90, HorizontalAlignment: Center, VerticalAlignment: Center); Text: "No completed round yet"; }
+Label #Explain { Anchor: (Height: 30); Style: (FontSize: 15, RenderBold: true, TextColor: #bcd1e6, HorizontalAlignment: Center, VerticalAlignment: Center); Text: "Finish a match to see player scores and round settings here."; }
+}
+Group { Anchor: (Height: 120); LayoutMode: Top; Background: #192d43; Padding: (Top: 6);
+Label #Recap0 { Anchor: (Height: 27); Style: (FontSize: 16, RenderBold: true, TextColor: #ffda90, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; }
+Label #Recap1 { Anchor: (Height: 27); Style: (FontSize: 14, RenderBold: true, TextColor: #c4daec, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; }
+Label #Recap2 { Anchor: (Height: 27); Style: (FontSize: 14, RenderBold: true, TextColor: #c4daec, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; }
+Label #Recap3 { Anchor: (Height: 27); Style: (FontSize: 14, RenderBold: true, TextColor: #c4daec, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; }
+}
+Label #Info { Anchor: (Height: 36); Style: (FontSize: 14, RenderBold: true, TextColor: #91d9cb, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; }
+Group { LayoutMode: Left; Anchor: (Height: 48); Group { Anchor: (Width: 292); }
+Button #Exit { Anchor: (Width: 236, Height: 48); Background: #18775f; Group #ExitFlash { Anchor: (Full: 0); Background: #cea451; Visible: false; HitTestVisible: false; }
+Label #ExitText { Anchor: (Height: 48); Style: (FontSize: 16, RenderBold: true, TextColor: #ffffff, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; HitTestVisible: false; }
+} } }

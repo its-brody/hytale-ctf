@@ -1,0 +1,22 @@
+{
+  "TranslationProperties": {
+    "Name": "Healing Beacon",
+    "Description": "Right-click the ground to heal nearby allies for 12 seconds."
+  },
+  "Icon": "Icons/ItemsGenerated/Veil_Beacon.png",
+  "Model": "Items/Bobe/Veil_Beacon.blockymodel",
+  "Texture": "Items/Bobe/Veil_Beacon.png",
+  "MaxStack": 8,
+  "Interactions": {
+    "Secondary": {
+      "Interactions": [
+        {
+          "Type": "BobeEcho"
+        }
+      ]
+    }
+  },
+  "UsePlayerAnimations": false,
+  "PlayerAnimationsId": "Item",
+  "Scale": 1.1
+}

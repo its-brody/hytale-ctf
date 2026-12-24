@@ -1,0 +1,22 @@
+{
+  "TranslationProperties": {
+    "Name": "Swordsman Crystal",
+    "Description": "Right-click the ground to summon a melee ally."
+  },
+  "Icon": "Icons/ItemsGenerated/Veil_Guard.png",
+  "Model": "Items/Bobe/Veil_Guard.blockymodel",
+  "Texture": "Items/Bobe/Veil_Guard.png",
+  "MaxStack": 8,
+  "Interactions": {
+    "Secondary": {
+      "Interactions": [
+        {
+          "Type": "BobeEcho"
+        }
+      ]
+    }
+  },
+  "UsePlayerAnimations": false,
+  "PlayerAnimationsId": "Item",
+  "Scale": 1.1
+}

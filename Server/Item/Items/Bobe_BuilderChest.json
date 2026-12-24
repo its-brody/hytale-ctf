@@ -1,0 +1,22 @@
+{
+  "TranslationProperties": {
+    "Name": "Team Chest",
+    "Description": "Right-click to open your team\u2019s shared storage."
+  },
+  "Icon": "Icons/ItemsGenerated/Veil_BuilderChest.png",
+  "Model": "Items/Bobe/Veil_BuilderChest.blockymodel",
+  "Texture": "Items/Bobe/Veil_BuilderChest.png",
+  "MaxStack": 1,
+  "Interactions": {
+    "Secondary": {
+      "Interactions": [
+        {
+          "Type": "BobeEcho"
+        }
+      ]
+    }
+  },
+  "UsePlayerAnimations": false,
+  "PlayerAnimationsId": "Item",
+  "Scale": 1.1
+}

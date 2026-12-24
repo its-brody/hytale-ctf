@@ -1,0 +1,1 @@
+{"Model": "NPC/Bobe/GuardUnit.blockymodel", "Texture": "NPC/Bobe/BlueUnit.png", "EyeHeight": 1.6, "HitBox": {"Min": {"X": -0.25, "Y": 0, "Z": -0.25}, "Max": {"X": 0.25, "Y": 1.9, "Z": 0.25}}, "AnimationSets": {"Idle": {"Animations": [{"Animation": "NPC/Bobe/GuardUnit.blockyanim", "Looping": true, "Speed": 1.0}]}}, "Light": {"Color": "#69f", "Radius": 1}}

@@ -1,0 +1,417 @@
+@RailScroll = ScrollbarStyle(Spacing: 4, Size: 5, Background: #112236, Handle: #506e88, HoveredHandle: #799db7, DraggedHandle: #ffd082);
+Group { LayoutMode: Left; Anchor: (Width: 1184, Height: 620);
+Group { Anchor: (Width: 912, Height: 620); Background: #101c2c; LayoutMode: Top;
+Group { Anchor: (Height: 62); LayoutMode: Left; Group { Anchor: (Width: 15); }
+Label #Heading { Anchor: (Width: 230, Height: 62); HitTestVisible: false; Style: (FontSize: 18, TextColor: #edf5fa, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; }
+Group { Anchor: (Width: 476, Height: 62); Padding: (Top: 12); LayoutMode: Left;
+TextField #Query { Anchor: (Width: 284, Height: 38); Background: #233752; Padding: (Horizontal: 10); Style: (FontSize: 16, TextColor: #ffffff); MaxLength: 48; }
+Group { Anchor: (Width: 6); }
+Button #Find { Anchor: (Width: 94, Height: 38); Background: #14775e; LayoutMode: Top;
+Label #FindText { Anchor: (Height: 38); HitTestVisible: false; Style: (FontSize: 15, TextColor: #ffffff, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; } }
+Group { Anchor: (Width: 6); }
+Button #ResetQuery { Anchor: (Width: 80, Height: 38); Background: #253c54; LayoutMode: Top;
+Label #ResetQueryText { Anchor: (Height: 38); HitTestVisible: false; Style: (FontSize: 15, TextColor: #ffffff, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; } }
+}
+Label #Total { Anchor: (Width: 176, Height: 62); HitTestVisible: false; Style: (FontSize: 15, TextColor: #ffd083, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; }
+}
+Group { Anchor: (Height: 48); LayoutMode: Left; Group { Anchor: (Width: 15); }
+Button #Tab0 { Anchor: (Width: 141, Height: 41); LayoutMode: Top; Background: #253c54;
+Label #Tab0Text { Anchor: (Width: 141, Height: 41); HitTestVisible: false; Style: (FontSize: 15, TextColor: #edf5fa, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; }
+}
+Group { Anchor: (Width: 6); }
+Button #Tab1 { Anchor: (Width: 141, Height: 41); LayoutMode: Top; Background: #253c54;
+Label #Tab1Text { Anchor: (Width: 141, Height: 41); HitTestVisible: false; Style: (FontSize: 15, TextColor: #edf5fa, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; }
+}
+Group { Anchor: (Width: 6); }
+Button #Tab2 { Anchor: (Width: 141, Height: 41); LayoutMode: Top; Background: #253c54;
+Label #Tab2Text { Anchor: (Width: 141, Height: 41); HitTestVisible: false; Style: (FontSize: 15, TextColor: #edf5fa, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; }
+}
+Group { Anchor: (Width: 6); }
+Button #Tab3 { Anchor: (Width: 141, Height: 41); LayoutMode: Top; Background: #253c54;
+Label #Tab3Text { Anchor: (Width: 141, Height: 41); HitTestVisible: false; Style: (FontSize: 15, TextColor: #edf5fa, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; }
+}
+Group { Anchor: (Width: 6); }
+Button #Tab4 { Anchor: (Width: 141, Height: 41); LayoutMode: Top; Background: #253c54;
+Label #Tab4Text { Anchor: (Width: 141, Height: 41); HitTestVisible: false; Style: (FontSize: 15, TextColor: #edf5fa, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; }
+}
+Group { Anchor: (Width: 6); }
+Button #Tab5 { Anchor: (Width: 141, Height: 41); LayoutMode: Top; Background: #253c54;
+Label #Tab5Text { Anchor: (Width: 141, Height: 41); HitTestVisible: false; Style: (FontSize: 15, TextColor: #edf5fa, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; }
+}
+Group { Anchor: (Width: 6); }
+}
+Group { Anchor: (Height: 42); LayoutMode: Left; Group { Anchor: (Width: 15); }
+Button #Kind0 { Anchor: (Width: 170, Height: 34); LayoutMode: Top; Background: #213349;
+Label #Kind0Text { Anchor: (Width: 170, Height: 34); HitTestVisible: false; Style: (FontSize: 14, TextColor: #edf5fa, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; }
+}
+Group { Anchor: (Width: 6); }
+Button #Kind1 { Anchor: (Width: 170, Height: 34); LayoutMode: Top; Background: #213349;
+Label #Kind1Text { Anchor: (Width: 170, Height: 34); HitTestVisible: false; Style: (FontSize: 14, TextColor: #edf5fa, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; }
+}
+Group { Anchor: (Width: 6); }
+Button #Kind2 { Anchor: (Width: 170, Height: 34); LayoutMode: Top; Background: #213349;
+Label #Kind2Text { Anchor: (Width: 170, Height: 34); HitTestVisible: false; Style: (FontSize: 14, TextColor: #edf5fa, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; }
+}
+Group { Anchor: (Width: 6); }
+Button #Kind3 { Anchor: (Width: 170, Height: 34); LayoutMode: Top; Background: #213349;
+Label #Kind3Text { Anchor: (Width: 170, Height: 34); HitTestVisible: false; Style: (FontSize: 14, TextColor: #edf5fa, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; }
+}
+Group { Anchor: (Width: 6); }
+Button #Kind4 { Anchor: (Width: 170, Height: 34); LayoutMode: Top; Background: #213349;
+Label #Kind4Text { Anchor: (Width: 170, Height: 34); HitTestVisible: false; Style: (FontSize: 14, TextColor: #edf5fa, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; }
+}
+Group { Anchor: (Width: 6); }
+}
+Group { Anchor: (Height: 73); LayoutMode: Left; Group { Anchor: (Width: 15); }
+Group { Anchor: (Width: 294); Button #Cell0 { Anchor: (Width: 288, Height: 67); Background: #20364b; LayoutMode: Left;
+Group { Anchor: (Width: 6); Group #Cell0Mark { Anchor: (Full: 0); Background: #ffce77; HitTestVisible: false; } }
+ItemIcon #Cell0Icon { Anchor: (Width: 49, Height: 49); HitTestVisible: false; }
+Group { Anchor: (Width: 230); LayoutMode: Top; HitTestVisible: false; Label #Cell0Text { Anchor: (Width: 230, Height: 36); HitTestVisible: false; Style: (FontSize: 14, TextColor: #edf5fa, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; }
+Label #Cell0Sub { Anchor: (Width: 230, Height: 23); HitTestVisible: false; Style: (FontSize: 13, TextColor: #a5dacc, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; }
+} } }
+Group { Anchor: (Width: 294); Button #Cell1 { Anchor: (Width: 288, Height: 67); Background: #20364b; LayoutMode: Left;
+Group { Anchor: (Width: 6); Group #Cell1Mark { Anchor: (Full: 0); Background: #ffce77; HitTestVisible: false; } }
+ItemIcon #Cell1Icon { Anchor: (Width: 49, Height: 49); HitTestVisible: false; }
+Group { Anchor: (Width: 230); LayoutMode: Top; HitTestVisible: false; Label #Cell1Text { Anchor: (Width: 230, Height: 36); HitTestVisible: false; Style: (FontSize: 14, TextColor: #edf5fa, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; }
+Label #Cell1Sub { Anchor: (Width: 230, Height: 23); HitTestVisible: false; Style: (FontSize: 13, TextColor: #a5dacc, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; }
+} } }
+Group { Anchor: (Width: 294); Button #Cell2 { Anchor: (Width: 288, Height: 67); Background: #20364b; LayoutMode: Left;
+Group { Anchor: (Width: 6); Group #Cell2Mark { Anchor: (Full: 0); Background: #ffce77; HitTestVisible: false; } }
+ItemIcon #Cell2Icon { Anchor: (Width: 49, Height: 49); HitTestVisible: false; }
+Group { Anchor: (Width: 230); LayoutMode: Top; HitTestVisible: false; Label #Cell2Text { Anchor: (Width: 230, Height: 36); HitTestVisible: false; Style: (FontSize: 14, TextColor: #edf5fa, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; }
+Label #Cell2Sub { Anchor: (Width: 230, Height: 23); HitTestVisible: false; Style: (FontSize: 13, TextColor: #a5dacc, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; }
+} } }
+}
+Group { Anchor: (Height: 73); LayoutMode: Left; Group { Anchor: (Width: 15); }
+Group { Anchor: (Width: 294); Button #Cell3 { Anchor: (Width: 288, Height: 67); Background: #20364b; LayoutMode: Left;
+Group { Anchor: (Width: 6); Group #Cell3Mark { Anchor: (Full: 0); Background: #ffce77; HitTestVisible: false; } }
+ItemIcon #Cell3Icon { Anchor: (Width: 49, Height: 49); HitTestVisible: false; }
+Group { Anchor: (Width: 230); LayoutMode: Top; HitTestVisible: false; Label #Cell3Text { Anchor: (Width: 230, Height: 36); HitTestVisible: false; Style: (FontSize: 14, TextColor: #edf5fa, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; }
+Label #Cell3Sub { Anchor: (Width: 230, Height: 23); HitTestVisible: false; Style: (FontSize: 13, TextColor: #a5dacc, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; }
+} } }
+Group { Anchor: (Width: 294); Button #Cell4 { Anchor: (Width: 288, Height: 67); Background: #20364b; LayoutMode: Left;
+Group { Anchor: (Width: 6); Group #Cell4Mark { Anchor: (Full: 0); Background: #ffce77; HitTestVisible: false; } }
+ItemIcon #Cell4Icon { Anchor: (Width: 49, Height: 49); HitTestVisible: false; }
+Group { Anchor: (Width: 230); LayoutMode: Top; HitTestVisible: false; Label #Cell4Text { Anchor: (Width: 230, Height: 36); HitTestVisible: false; Style: (FontSize: 14, TextColor: #edf5fa, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; }
+Label #Cell4Sub { Anchor: (Width: 230, Height: 23); HitTestVisible: false; Style: (FontSize: 13, TextColor: #a5dacc, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; }
+} } }
+Group { Anchor: (Width: 294); Button #Cell5 { Anchor: (Width: 288, Height: 67); Background: #20364b; LayoutMode: Left;
+Group { Anchor: (Width: 6); Group #Cell5Mark { Anchor: (Full: 0); Background: #ffce77; HitTestVisible: false; } }
+ItemIcon #Cell5Icon { Anchor: (Width: 49, Height: 49); HitTestVisible: false; }
+Group { Anchor: (Width: 230); LayoutMode: Top; HitTestVisible: false; Label #Cell5Text { Anchor: (Width: 230, Height: 36); HitTestVisible: false; Style: (FontSize: 14, TextColor: #edf5fa, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; }
+Label #Cell5Sub { Anchor: (Width: 230, Height: 23); HitTestVisible: false; Style: (FontSize: 13, TextColor: #a5dacc, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; }
+} } }
+}
+Group { Anchor: (Height: 73); LayoutMode: Left; Group { Anchor: (Width: 15); }
+Group { Anchor: (Width: 294); Button #Cell6 { Anchor: (Width: 288, Height: 67); Background: #20364b; LayoutMode: Left;
+Group { Anchor: (Width: 6); Group #Cell6Mark { Anchor: (Full: 0); Background: #ffce77; HitTestVisible: false; } }
+ItemIcon #Cell6Icon { Anchor: (Width: 49, Height: 49); HitTestVisible: false; }
+Group { Anchor: (Width: 230); LayoutMode: Top; HitTestVisible: false; Label #Cell6Text { Anchor: (Width: 230, Height: 36); HitTestVisible: false; Style: (FontSize: 14, TextColor: #edf5fa, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; }
+Label #Cell6Sub { Anchor: (Width: 230, Height: 23); HitTestVisible: false; Style: (FontSize: 13, TextColor: #a5dacc, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; }
+} } }
+Group { Anchor: (Width: 294); Button #Cell7 { Anchor: (Width: 288, Height: 67); Background: #20364b; LayoutMode: Left;
+Group { Anchor: (Width: 6); Group #Cell7Mark { Anchor: (Full: 0); Background: #ffce77; HitTestVisible: false; } }
+ItemIcon #Cell7Icon { Anchor: (Width: 49, Height: 49); HitTestVisible: false; }
+Group { Anchor: (Width: 230); LayoutMode: Top; HitTestVisible: false; Label #Cell7Text { Anchor: (Width: 230, Height: 36); HitTestVisible: false; Style: (FontSize: 14, TextColor: #edf5fa, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; }
+Label #Cell7Sub { Anchor: (Width: 230, Height: 23); HitTestVisible: false; Style: (FontSize: 13, TextColor: #a5dacc, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; }
+} } }
+Group { Anchor: (Width: 294); Button #Cell8 { Anchor: (Width: 288, Height: 67); Background: #20364b; LayoutMode: Left;
+Group { Anchor: (Width: 6); Group #Cell8Mark { Anchor: (Full: 0); Background: #ffce77; HitTestVisible: false; } }
+ItemIcon #Cell8Icon { Anchor: (Width: 49, Height: 49); HitTestVisible: false; }
+Group { Anchor: (Width: 230); LayoutMode: Top; HitTestVisible: false; Label #Cell8Text { Anchor: (Width: 230, Height: 36); HitTestVisible: false; Style: (FontSize: 14, TextColor: #edf5fa, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; }
+Label #Cell8Sub { Anchor: (Width: 230, Height: 23); HitTestVisible: false; Style: (FontSize: 13, TextColor: #a5dacc, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; }
+} } }
+}
+Group { Anchor: (Height: 73); LayoutMode: Left; Group { Anchor: (Width: 15); }
+Group { Anchor: (Width: 294); Button #Cell9 { Anchor: (Width: 288, Height: 67); Background: #20364b; LayoutMode: Left;
+Group { Anchor: (Width: 6); Group #Cell9Mark { Anchor: (Full: 0); Background: #ffce77; HitTestVisible: false; } }
+ItemIcon #Cell9Icon { Anchor: (Width: 49, Height: 49); HitTestVisible: false; }
+Group { Anchor: (Width: 230); LayoutMode: Top; HitTestVisible: false; Label #Cell9Text { Anchor: (Width: 230, Height: 36); HitTestVisible: false; Style: (FontSize: 14, TextColor: #edf5fa, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; }
+Label #Cell9Sub { Anchor: (Width: 230, Height: 23); HitTestVisible: false; Style: (FontSize: 13, TextColor: #a5dacc, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; }
+} } }
+Group { Anchor: (Width: 294); Button #Cell10 { Anchor: (Width: 288, Height: 67); Background: #20364b; LayoutMode: Left;
+Group { Anchor: (Width: 6); Group #Cell10Mark { Anchor: (Full: 0); Background: #ffce77; HitTestVisible: false; } }
+ItemIcon #Cell10Icon { Anchor: (Width: 49, Height: 49); HitTestVisible: false; }
+Group { Anchor: (Width: 230); LayoutMode: Top; HitTestVisible: false; Label #Cell10Text { Anchor: (Width: 230, Height: 36); HitTestVisible: false; Style: (FontSize: 14, TextColor: #edf5fa, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; }
+Label #Cell10Sub { Anchor: (Width: 230, Height: 23); HitTestVisible: false; Style: (FontSize: 13, TextColor: #a5dacc, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; }
+} } }
+Group { Anchor: (Width: 294); Button #Cell11 { Anchor: (Width: 288, Height: 67); Background: #20364b; LayoutMode: Left;
+Group { Anchor: (Width: 6); Group #Cell11Mark { Anchor: (Full: 0); Background: #ffce77; HitTestVisible: false; } }
+ItemIcon #Cell11Icon { Anchor: (Width: 49, Height: 49); HitTestVisible: false; }
+Group { Anchor: (Width: 230); LayoutMode: Top; HitTestVisible: false; Label #Cell11Text { Anchor: (Width: 230, Height: 36); HitTestVisible: false; Style: (FontSize: 14, TextColor: #edf5fa, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; }
+Label #Cell11Sub { Anchor: (Width: 230, Height: 23); HitTestVisible: false; Style: (FontSize: 13, TextColor: #a5dacc, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; }
+} } }
+}
+Label #Info { Anchor: (Width: 912, Height: 36); HitTestVisible: false; Style: (FontSize: 14, TextColor: #ffdb99, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; }
+Group { Anchor: (Height: 49); LayoutMode: Left; Group { Anchor: (Width: 15); }
+Button #Less { Anchor: (Width: 141, Height: 40); LayoutMode: Top; Background: #253c54;
+Label #LessText { Anchor: (Width: 141, Height: 40); HitTestVisible: false; Style: (FontSize: 15, TextColor: #edf5fa, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; }
+}
+Group { Anchor: (Width: 6); }
+Button #MoreOne { Anchor: (Width: 141, Height: 40); LayoutMode: Top; Background: #253c54;
+Label #MoreOneText { Anchor: (Width: 141, Height: 40); HitTestVisible: false; Style: (FontSize: 15, TextColor: #edf5fa, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; }
+}
+Group { Anchor: (Width: 6); }
+Button #Batch { Anchor: (Width: 141, Height: 40); LayoutMode: Top; Background: #166955;
+Label #BatchText { Anchor: (Width: 141, Height: 40); HitTestVisible: false; Style: (FontSize: 15, TextColor: #edf5fa, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; }
+}
+Group { Anchor: (Width: 6); }
+Button #Extra { Anchor: (Width: 141, Height: 40); LayoutMode: Top; Background: #28557a;
+Label #ExtraText { Anchor: (Width: 141, Height: 40); HitTestVisible: false; Style: (FontSize: 14, TextColor: #edf5fa, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; }
+}
+Group { Anchor: (Width: 6); }
+Button #Remove { Anchor: (Width: 141, Height: 40); LayoutMode: Top; Background: #743943;
+Label #RemoveText { Anchor: (Width: 141, Height: 40); HitTestVisible: false; Style: (FontSize: 15, TextColor: #edf5fa, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; }
+}
+Group { Anchor: (Width: 6); }
+Button #Finish { Anchor: (Width: 141, Height: 40); LayoutMode: Top; Background: #14775e;
+Label #FinishText { Anchor: (Width: 141, Height: 40); HitTestVisible: false; Style: (FontSize: 15, TextColor: #edf5fa, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; }
+}
+Group { Anchor: (Width: 6); }
+}
+Group { Anchor: (Height: 48); LayoutMode: Left; Group { Anchor: (Width: 206); }
+Button #Prior { Anchor: (Width: 130, Height: 38); LayoutMode: Top; Background: #253c54;
+Label #PriorText { Anchor: (Width: 130, Height: 38); HitTestVisible: false; Style: (FontSize: 15, TextColor: #edf5fa, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; }
+}
+Group { Anchor: (Width: 6); }
+Label #Page { Anchor: (Width: 222, Height: 38); HitTestVisible: false; Style: (FontSize: 15, TextColor: #edf5fa, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; }
+Button #Following { Anchor: (Width: 130, Height: 38); LayoutMode: Top; Background: #253c54;
+Label #FollowingText { Anchor: (Width: 130, Height: 38); HitTestVisible: false; Style: (FontSize: 15, TextColor: #edf5fa, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; }
+}
+Group { Anchor: (Width: 6); }
+}
+Label #Hint { Anchor: (Width: 912, Height: 36); HitTestVisible: false; Style: (FontSize: 14, TextColor: #a8c6df, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; }
+}
+Group { Anchor: (Width: 272, Height: 620); LayoutMode: Top; Padding: (Horizontal: 10); Background: #192d43;
+Label #CheckCount { Anchor: (Height: 46); Style: (FontSize: 15, TextColor: #ffda90, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; HitTestVisible: false; }
+Group #Rail { LayoutMode: TopScrolling; Anchor: (Height: 542); ScrollbarStyle: @RailScroll;
+Button #Nav0 { Anchor: (Height: 52); Background: #223b53;
+Group #Nav0Active { Anchor: (Full: 0); Visible: false; Background: #42494c; HitTestVisible: false; }
+Group #Nav0Inactive { Anchor: (Full: 0); Visible: false; Background: #18293b; HitTestVisible: false; }
+Group #Nav0Flash { Anchor: (Full: 0); Visible: false; Background: #826829; HitTestVisible: false; }
+Group #Nav0Stripe { Anchor: (Left: 0, Top: 0, Bottom: 0, Width: 4); Background: #ffd082; HitTestVisible: false; }
+Group { Anchor: (Full: 0); LayoutMode: Left; HitTestVisible: false;Group { Anchor: (Width: 36); Label  { Anchor: (Height: 52); Style: (FontSize: 13, TextColor: #9fb5c8, RenderBold: false, HorizontalAlignment: Center, VerticalAlignment: Center); Text: "01"; HitTestVisible: false; }
+}
+Group { Anchor: (Width: 173); LayoutMode: Top; Padding: (Top: 4);Label #Nav0Text { Anchor: (Height: 23); Style: (FontSize: 15, TextColor: #f7fafe, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; HitTestVisible: false; }
+Label #Nav0Summary { Anchor: (Height: 21); Style: (FontSize: 13, TextColor: #bbd0e2, RenderBold: false, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; HitTestVisible: false; }
+}
+Group { Anchor: (Width: 34);Group #Nav0Here { Anchor: (Width: 20, Height: 20); Background: (TexturePath: "CheckHere.png"); HitTestVisible: false; }
+Group #Nav0Skip { Anchor: (Width: 20, Height: 20); Background: (TexturePath: "CheckSkip.png"); HitTestVisible: false; }
+Group #Nav0Done { Anchor: (Width: 20, Height: 20); Background: (TexturePath: "CheckDone.png"); HitTestVisible: false; }
+Group #Nav0Pending { Anchor: (Width: 20, Height: 20); Background: (TexturePath: "CheckPending.png"); HitTestVisible: false; }
+} } } Group { Anchor: (Height: 4); }
+Button #Nav1 { Anchor: (Height: 52); Background: #223b53;
+Group #Nav1Active { Anchor: (Full: 0); Visible: false; Background: #42494c; HitTestVisible: false; }
+Group #Nav1Inactive { Anchor: (Full: 0); Visible: false; Background: #18293b; HitTestVisible: false; }
+Group #Nav1Flash { Anchor: (Full: 0); Visible: false; Background: #826829; HitTestVisible: false; }
+Group #Nav1Stripe { Anchor: (Left: 0, Top: 0, Bottom: 0, Width: 4); Background: #ffd082; HitTestVisible: false; }
+Group { Anchor: (Full: 0); LayoutMode: Left; HitTestVisible: false;Group { Anchor: (Width: 36); Label  { Anchor: (Height: 52); Style: (FontSize: 13, TextColor: #9fb5c8, RenderBold: false, HorizontalAlignment: Center, VerticalAlignment: Center); Text: "02"; HitTestVisible: false; }
+}
+Group { Anchor: (Width: 173); LayoutMode: Top; Padding: (Top: 4);Label #Nav1Text { Anchor: (Height: 23); Style: (FontSize: 15, TextColor: #f7fafe, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; HitTestVisible: false; }
+Label #Nav1Summary { Anchor: (Height: 21); Style: (FontSize: 13, TextColor: #bbd0e2, RenderBold: false, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; HitTestVisible: false; }
+}
+Group { Anchor: (Width: 34);Group #Nav1Here { Anchor: (Width: 20, Height: 20); Background: (TexturePath: "CheckHere.png"); HitTestVisible: false; }
+Group #Nav1Skip { Anchor: (Width: 20, Height: 20); Background: (TexturePath: "CheckSkip.png"); HitTestVisible: false; }
+Group #Nav1Done { Anchor: (Width: 20, Height: 20); Background: (TexturePath: "CheckDone.png"); HitTestVisible: false; }
+Group #Nav1Pending { Anchor: (Width: 20, Height: 20); Background: (TexturePath: "CheckPending.png"); HitTestVisible: false; }
+} } } Group { Anchor: (Height: 4); }
+Button #Nav2 { Anchor: (Height: 52); Background: #223b53;
+Group #Nav2Active { Anchor: (Full: 0); Visible: false; Background: #42494c; HitTestVisible: false; }
+Group #Nav2Inactive { Anchor: (Full: 0); Visible: false; Background: #18293b; HitTestVisible: false; }
+Group #Nav2Flash { Anchor: (Full: 0); Visible: false; Background: #826829; HitTestVisible: false; }
+Group #Nav2Stripe { Anchor: (Left: 0, Top: 0, Bottom: 0, Width: 4); Background: #ffd082; HitTestVisible: false; }
+Group { Anchor: (Full: 0); LayoutMode: Left; HitTestVisible: false;Group { Anchor: (Width: 36); Label  { Anchor: (Height: 52); Style: (FontSize: 13, TextColor: #9fb5c8, RenderBold: false, HorizontalAlignment: Center, VerticalAlignment: Center); Text: "03"; HitTestVisible: false; }
+}
+Group { Anchor: (Width: 173); LayoutMode: Top; Padding: (Top: 4);Label #Nav2Text { Anchor: (Height: 23); Style: (FontSize: 15, TextColor: #f7fafe, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; HitTestVisible: false; }
+Label #Nav2Summary { Anchor: (Height: 21); Style: (FontSize: 13, TextColor: #bbd0e2, RenderBold: false, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; HitTestVisible: false; }
+}
+Group { Anchor: (Width: 34);Group #Nav2Here { Anchor: (Width: 20, Height: 20); Background: (TexturePath: "CheckHere.png"); HitTestVisible: false; }
+Group #Nav2Skip { Anchor: (Width: 20, Height: 20); Background: (TexturePath: "CheckSkip.png"); HitTestVisible: false; }
+Group #Nav2Done { Anchor: (Width: 20, Height: 20); Background: (TexturePath: "CheckDone.png"); HitTestVisible: false; }
+Group #Nav2Pending { Anchor: (Width: 20, Height: 20); Background: (TexturePath: "CheckPending.png"); HitTestVisible: false; }
+} } } Group { Anchor: (Height: 4); }
+Button #Nav3 { Anchor: (Height: 52); Background: #223b53;
+Group #Nav3Active { Anchor: (Full: 0); Visible: false; Background: #42494c; HitTestVisible: false; }
+Group #Nav3Inactive { Anchor: (Full: 0); Visible: false; Background: #18293b; HitTestVisible: false; }
+Group #Nav3Flash { Anchor: (Full: 0); Visible: false; Background: #826829; HitTestVisible: false; }
+Group #Nav3Stripe { Anchor: (Left: 0, Top: 0, Bottom: 0, Width: 4); Background: #ffd082; HitTestVisible: false; }
+Group { Anchor: (Full: 0); LayoutMode: Left; HitTestVisible: false;Group { Anchor: (Width: 36); Label  { Anchor: (Height: 52); Style: (FontSize: 13, TextColor: #9fb5c8, RenderBold: false, HorizontalAlignment: Center, VerticalAlignment: Center); Text: "04"; HitTestVisible: false; }
+}
+Group { Anchor: (Width: 173); LayoutMode: Top; Padding: (Top: 4);Label #Nav3Text { Anchor: (Height: 23); Style: (FontSize: 15, TextColor: #f7fafe, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; HitTestVisible: false; }
+Label #Nav3Summary { Anchor: (Height: 21); Style: (FontSize: 13, TextColor: #bbd0e2, RenderBold: false, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; HitTestVisible: false; }
+}
+Group { Anchor: (Width: 34);Group #Nav3Here { Anchor: (Width: 20, Height: 20); Background: (TexturePath: "CheckHere.png"); HitTestVisible: false; }
+Group #Nav3Skip { Anchor: (Width: 20, Height: 20); Background: (TexturePath: "CheckSkip.png"); HitTestVisible: false; }
+Group #Nav3Done { Anchor: (Width: 20, Height: 20); Background: (TexturePath: "CheckDone.png"); HitTestVisible: false; }
+Group #Nav3Pending { Anchor: (Width: 20, Height: 20); Background: (TexturePath: "CheckPending.png"); HitTestVisible: false; }
+} } } Group { Anchor: (Height: 4); }
+Button #Nav4 { Anchor: (Height: 52); Background: #223b53;
+Group #Nav4Active { Anchor: (Full: 0); Visible: false; Background: #42494c; HitTestVisible: false; }
+Group #Nav4Inactive { Anchor: (Full: 0); Visible: false; Background: #18293b; HitTestVisible: false; }
+Group #Nav4Flash { Anchor: (Full: 0); Visible: false; Background: #826829; HitTestVisible: false; }
+Group #Nav4Stripe { Anchor: (Left: 0, Top: 0, Bottom: 0, Width: 4); Background: #ffd082; HitTestVisible: false; }
+Group { Anchor: (Full: 0); LayoutMode: Left; HitTestVisible: false;Group { Anchor: (Width: 36); Label  { Anchor: (Height: 52); Style: (FontSize: 13, TextColor: #9fb5c8, RenderBold: false, HorizontalAlignment: Center, VerticalAlignment: Center); Text: "05"; HitTestVisible: false; }
+}
+Group { Anchor: (Width: 173); LayoutMode: Top; Padding: (Top: 4);Label #Nav4Text { Anchor: (Height: 23); Style: (FontSize: 15, TextColor: #f7fafe, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; HitTestVisible: false; }
+Label #Nav4Summary { Anchor: (Height: 21); Style: (FontSize: 13, TextColor: #bbd0e2, RenderBold: false, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; HitTestVisible: false; }
+}
+Group { Anchor: (Width: 34);Group #Nav4Here { Anchor: (Width: 20, Height: 20); Background: (TexturePath: "CheckHere.png"); HitTestVisible: false; }
+Group #Nav4Skip { Anchor: (Width: 20, Height: 20); Background: (TexturePath: "CheckSkip.png"); HitTestVisible: false; }
+Group #Nav4Done { Anchor: (Width: 20, Height: 20); Background: (TexturePath: "CheckDone.png"); HitTestVisible: false; }
+Group #Nav4Pending { Anchor: (Width: 20, Height: 20); Background: (TexturePath: "CheckPending.png"); HitTestVisible: false; }
+} } } Group { Anchor: (Height: 4); }
+Button #Nav5 { Anchor: (Height: 52); Background: #223b53;
+Group #Nav5Active { Anchor: (Full: 0); Visible: false; Background: #42494c; HitTestVisible: false; }
+Group #Nav5Inactive { Anchor: (Full: 0); Visible: false; Background: #18293b; HitTestVisible: false; }
+Group #Nav5Flash { Anchor: (Full: 0); Visible: false; Background: #826829; HitTestVisible: false; }
+Group #Nav5Stripe { Anchor: (Left: 0, Top: 0, Bottom: 0, Width: 4); Background: #ffd082; HitTestVisible: false; }
+Group { Anchor: (Full: 0); LayoutMode: Left; HitTestVisible: false;Group { Anchor: (Width: 36); Label  { Anchor: (Height: 52); Style: (FontSize: 13, TextColor: #9fb5c8, RenderBold: false, HorizontalAlignment: Center, VerticalAlignment: Center); Text: "06"; HitTestVisible: false; }
+}
+Group { Anchor: (Width: 173); LayoutMode: Top; Padding: (Top: 4);Label #Nav5Text { Anchor: (Height: 23); Style: (FontSize: 15, TextColor: #f7fafe, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; HitTestVisible: false; }
+Label #Nav5Summary { Anchor: (Height: 21); Style: (FontSize: 13, TextColor: #bbd0e2, RenderBold: false, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; HitTestVisible: false; }
+}
+Group { Anchor: (Width: 34);Group #Nav5Here { Anchor: (Width: 20, Height: 20); Background: (TexturePath: "CheckHere.png"); HitTestVisible: false; }
+Group #Nav5Skip { Anchor: (Width: 20, Height: 20); Background: (TexturePath: "CheckSkip.png"); HitTestVisible: false; }
+Group #Nav5Done { Anchor: (Width: 20, Height: 20); Background: (TexturePath: "CheckDone.png"); HitTestVisible: false; }
+Group #Nav5Pending { Anchor: (Width: 20, Height: 20); Background: (TexturePath: "CheckPending.png"); HitTestVisible: false; }
+} } } Group { Anchor: (Height: 4); }
+Button #Nav6 { Anchor: (Height: 52); Background: #223b53;
+Group #Nav6Active { Anchor: (Full: 0); Visible: false; Background: #42494c; HitTestVisible: false; }
+Group #Nav6Inactive { Anchor: (Full: 0); Visible: false; Background: #18293b; HitTestVisible: false; }
+Group #Nav6Flash { Anchor: (Full: 0); Visible: false; Background: #826829; HitTestVisible: false; }
+Group #Nav6Stripe { Anchor: (Left: 0, Top: 0, Bottom: 0, Width: 4); Background: #ffd082; HitTestVisible: false; }
+Group { Anchor: (Full: 0); LayoutMode: Left; HitTestVisible: false;Group { Anchor: (Width: 36); Label  { Anchor: (Height: 52); Style: (FontSize: 13, TextColor: #9fb5c8, RenderBold: false, HorizontalAlignment: Center, VerticalAlignment: Center); Text: "07"; HitTestVisible: false; }
+}
+Group { Anchor: (Width: 173); LayoutMode: Top; Padding: (Top: 4);Label #Nav6Text { Anchor: (Height: 23); Style: (FontSize: 15, TextColor: #f7fafe, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; HitTestVisible: false; }
+Label #Nav6Summary { Anchor: (Height: 21); Style: (FontSize: 13, TextColor: #bbd0e2, RenderBold: false, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; HitTestVisible: false; }
+}
+Group { Anchor: (Width: 34);Group #Nav6Here { Anchor: (Width: 20, Height: 20); Background: (TexturePath: "CheckHere.png"); HitTestVisible: false; }
+Group #Nav6Skip { Anchor: (Width: 20, Height: 20); Background: (TexturePath: "CheckSkip.png"); HitTestVisible: false; }
+Group #Nav6Done { Anchor: (Width: 20, Height: 20); Background: (TexturePath: "CheckDone.png"); HitTestVisible: false; }
+Group #Nav6Pending { Anchor: (Width: 20, Height: 20); Background: (TexturePath: "CheckPending.png"); HitTestVisible: false; }
+} } } Group { Anchor: (Height: 4); }
+Button #Nav7 { Anchor: (Height: 52); Background: #223b53;
+Group #Nav7Active { Anchor: (Full: 0); Visible: false; Background: #42494c; HitTestVisible: false; }
+Group #Nav7Inactive { Anchor: (Full: 0); Visible: false; Background: #18293b; HitTestVisible: false; }
+Group #Nav7Flash { Anchor: (Full: 0); Visible: false; Background: #826829; HitTestVisible: false; }
+Group #Nav7Stripe { Anchor: (Left: 0, Top: 0, Bottom: 0, Width: 4); Background: #ffd082; HitTestVisible: false; }
+Group { Anchor: (Full: 0); LayoutMode: Left; HitTestVisible: false;Group { Anchor: (Width: 36); Label  { Anchor: (Height: 52); Style: (FontSize: 13, TextColor: #9fb5c8, RenderBold: false, HorizontalAlignment: Center, VerticalAlignment: Center); Text: "08"; HitTestVisible: false; }
+}
+Group { Anchor: (Width: 173); LayoutMode: Top; Padding: (Top: 4);Label #Nav7Text { Anchor: (Height: 23); Style: (FontSize: 15, TextColor: #f7fafe, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; HitTestVisible: false; }
+Label #Nav7Summary { Anchor: (Height: 21); Style: (FontSize: 13, TextColor: #bbd0e2, RenderBold: false, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; HitTestVisible: false; }
+}
+Group { Anchor: (Width: 34);Group #Nav7Here { Anchor: (Width: 20, Height: 20); Background: (TexturePath: "CheckHere.png"); HitTestVisible: false; }
+Group #Nav7Skip { Anchor: (Width: 20, Height: 20); Background: (TexturePath: "CheckSkip.png"); HitTestVisible: false; }
+Group #Nav7Done { Anchor: (Width: 20, Height: 20); Background: (TexturePath: "CheckDone.png"); HitTestVisible: false; }
+Group #Nav7Pending { Anchor: (Width: 20, Height: 20); Background: (TexturePath: "CheckPending.png"); HitTestVisible: false; }
+} } } Group { Anchor: (Height: 4); }
+Button #Nav8 { Anchor: (Height: 52); Background: #223b53;
+Group #Nav8Active { Anchor: (Full: 0); Visible: false; Background: #42494c; HitTestVisible: false; }
+Group #Nav8Inactive { Anchor: (Full: 0); Visible: false; Background: #18293b; HitTestVisible: false; }
+Group #Nav8Flash { Anchor: (Full: 0); Visible: false; Background: #826829; HitTestVisible: false; }
+Group #Nav8Stripe { Anchor: (Left: 0, Top: 0, Bottom: 0, Width: 4); Background: #ffd082; HitTestVisible: false; }
+Group { Anchor: (Full: 0); LayoutMode: Left; HitTestVisible: false;Group { Anchor: (Width: 36); Label  { Anchor: (Height: 52); Style: (FontSize: 13, TextColor: #9fb5c8, RenderBold: false, HorizontalAlignment: Center, VerticalAlignment: Center); Text: "09"; HitTestVisible: false; }
+}
+Group { Anchor: (Width: 173); LayoutMode: Top; Padding: (Top: 4);Label #Nav8Text { Anchor: (Height: 23); Style: (FontSize: 15, TextColor: #f7fafe, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; HitTestVisible: false; }
+Label #Nav8Summary { Anchor: (Height: 21); Style: (FontSize: 13, TextColor: #bbd0e2, RenderBold: false, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; HitTestVisible: false; }
+}
+Group { Anchor: (Width: 34);Group #Nav8Here { Anchor: (Width: 20, Height: 20); Background: (TexturePath: "CheckHere.png"); HitTestVisible: false; }
+Group #Nav8Skip { Anchor: (Width: 20, Height: 20); Background: (TexturePath: "CheckSkip.png"); HitTestVisible: false; }
+Group #Nav8Done { Anchor: (Width: 20, Height: 20); Background: (TexturePath: "CheckDone.png"); HitTestVisible: false; }
+Group #Nav8Pending { Anchor: (Width: 20, Height: 20); Background: (TexturePath: "CheckPending.png"); HitTestVisible: false; }
+} } } Group { Anchor: (Height: 4); }
+Button #Nav9 { Anchor: (Height: 52); Background: #223b53;
+Group #Nav9Active { Anchor: (Full: 0); Visible: false; Background: #42494c; HitTestVisible: false; }
+Group #Nav9Inactive { Anchor: (Full: 0); Visible: false; Background: #18293b; HitTestVisible: false; }
+Group #Nav9Flash { Anchor: (Full: 0); Visible: false; Background: #826829; HitTestVisible: false; }
+Group #Nav9Stripe { Anchor: (Left: 0, Top: 0, Bottom: 0, Width: 4); Background: #ffd082; HitTestVisible: false; }
+Group { Anchor: (Full: 0); LayoutMode: Left; HitTestVisible: false;Group { Anchor: (Width: 36); Label  { Anchor: (Height: 52); Style: (FontSize: 13, TextColor: #9fb5c8, RenderBold: false, HorizontalAlignment: Center, VerticalAlignment: Center); Text: "10"; HitTestVisible: false; }
+}
+Group { Anchor: (Width: 173); LayoutMode: Top; Padding: (Top: 4);Label #Nav9Text { Anchor: (Height: 23); Style: (FontSize: 15, TextColor: #f7fafe, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; HitTestVisible: false; }
+Label #Nav9Summary { Anchor: (Height: 21); Style: (FontSize: 13, TextColor: #bbd0e2, RenderBold: false, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; HitTestVisible: false; }
+}
+Group { Anchor: (Width: 34);Group #Nav9Here { Anchor: (Width: 20, Height: 20); Background: (TexturePath: "CheckHere.png"); HitTestVisible: false; }
+Group #Nav9Skip { Anchor: (Width: 20, Height: 20); Background: (TexturePath: "CheckSkip.png"); HitTestVisible: false; }
+Group #Nav9Done { Anchor: (Width: 20, Height: 20); Background: (TexturePath: "CheckDone.png"); HitTestVisible: false; }
+Group #Nav9Pending { Anchor: (Width: 20, Height: 20); Background: (TexturePath: "CheckPending.png"); HitTestVisible: false; }
+} } } Group { Anchor: (Height: 4); }
+Button #Nav10 { Anchor: (Height: 52); Background: #223b53;
+Group #Nav10Active { Anchor: (Full: 0); Visible: false; Background: #42494c; HitTestVisible: false; }
+Group #Nav10Inactive { Anchor: (Full: 0); Visible: false; Background: #18293b; HitTestVisible: false; }
+Group #Nav10Flash { Anchor: (Full: 0); Visible: false; Background: #826829; HitTestVisible: false; }
+Group #Nav10Stripe { Anchor: (Left: 0, Top: 0, Bottom: 0, Width: 4); Background: #ffd082; HitTestVisible: false; }
+Group { Anchor: (Full: 0); LayoutMode: Left; HitTestVisible: false;Group { Anchor: (Width: 36); Label  { Anchor: (Height: 52); Style: (FontSize: 13, TextColor: #9fb5c8, RenderBold: false, HorizontalAlignment: Center, VerticalAlignment: Center); Text: "11"; HitTestVisible: false; }
+}
+Group { Anchor: (Width: 173); LayoutMode: Top; Padding: (Top: 4);Label #Nav10Text { Anchor: (Height: 23); Style: (FontSize: 15, TextColor: #f7fafe, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; HitTestVisible: false; }
+Label #Nav10Summary { Anchor: (Height: 21); Style: (FontSize: 13, TextColor: #bbd0e2, RenderBold: false, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; HitTestVisible: false; }
+}
+Group { Anchor: (Width: 34);Group #Nav10Here { Anchor: (Width: 20, Height: 20); Background: (TexturePath: "CheckHere.png"); HitTestVisible: false; }
+Group #Nav10Skip { Anchor: (Width: 20, Height: 20); Background: (TexturePath: "CheckSkip.png"); HitTestVisible: false; }
+Group #Nav10Done { Anchor: (Width: 20, Height: 20); Background: (TexturePath: "CheckDone.png"); HitTestVisible: false; }
+Group #Nav10Pending { Anchor: (Width: 20, Height: 20); Background: (TexturePath: "CheckPending.png"); HitTestVisible: false; }
+} } } Group { Anchor: (Height: 4); }
+Button #Nav11 { Anchor: (Height: 52); Background: #223b53;
+Group #Nav11Active { Anchor: (Full: 0); Visible: false; Background: #42494c; HitTestVisible: false; }
+Group #Nav11Inactive { Anchor: (Full: 0); Visible: false; Background: #18293b; HitTestVisible: false; }
+Group #Nav11Flash { Anchor: (Full: 0); Visible: false; Background: #826829; HitTestVisible: false; }
+Group #Nav11Stripe { Anchor: (Left: 0, Top: 0, Bottom: 0, Width: 4); Background: #ffd082; HitTestVisible: false; }
+Group { Anchor: (Full: 0); LayoutMode: Left; HitTestVisible: false;Group { Anchor: (Width: 36); Label  { Anchor: (Height: 52); Style: (FontSize: 13, TextColor: #9fb5c8, RenderBold: false, HorizontalAlignment: Center, VerticalAlignment: Center); Text: "12"; HitTestVisible: false; }
+}
+Group { Anchor: (Width: 173); LayoutMode: Top; Padding: (Top: 4);Label #Nav11Text { Anchor: (Height: 23); Style: (FontSize: 15, TextColor: #f7fafe, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; HitTestVisible: false; }
+Label #Nav11Summary { Anchor: (Height: 21); Style: (FontSize: 13, TextColor: #bbd0e2, RenderBold: false, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; HitTestVisible: false; }
+}
+Group { Anchor: (Width: 34);Group #Nav11Here { Anchor: (Width: 20, Height: 20); Background: (TexturePath: "CheckHere.png"); HitTestVisible: false; }
+Group #Nav11Skip { Anchor: (Width: 20, Height: 20); Background: (TexturePath: "CheckSkip.png"); HitTestVisible: false; }
+Group #Nav11Done { Anchor: (Width: 20, Height: 20); Background: (TexturePath: "CheckDone.png"); HitTestVisible: false; }
+Group #Nav11Pending { Anchor: (Width: 20, Height: 20); Background: (TexturePath: "CheckPending.png"); HitTestVisible: false; }
+} } } Group { Anchor: (Height: 4); }
+Button #Nav12 { Anchor: (Height: 52); Background: #223b53;
+Group #Nav12Active { Anchor: (Full: 0); Visible: false; Background: #42494c; HitTestVisible: false; }
+Group #Nav12Inactive { Anchor: (Full: 0); Visible: false; Background: #18293b; HitTestVisible: false; }
+Group #Nav12Flash { Anchor: (Full: 0); Visible: false; Background: #826829; HitTestVisible: false; }
+Group #Nav12Stripe { Anchor: (Left: 0, Top: 0, Bottom: 0, Width: 4); Background: #ffd082; HitTestVisible: false; }
+Group { Anchor: (Full: 0); LayoutMode: Left; HitTestVisible: false;Group { Anchor: (Width: 36); Label  { Anchor: (Height: 52); Style: (FontSize: 13, TextColor: #9fb5c8, RenderBold: false, HorizontalAlignment: Center, VerticalAlignment: Center); Text: "13"; HitTestVisible: false; }
+}
+Group { Anchor: (Width: 173); LayoutMode: Top; Padding: (Top: 4);Label #Nav12Text { Anchor: (Height: 23); Style: (FontSize: 15, TextColor: #f7fafe, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; HitTestVisible: false; }
+Label #Nav12Summary { Anchor: (Height: 21); Style: (FontSize: 13, TextColor: #bbd0e2, RenderBold: false, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; HitTestVisible: false; }
+}
+Group { Anchor: (Width: 34);Group #Nav12Here { Anchor: (Width: 20, Height: 20); Background: (TexturePath: "CheckHere.png"); HitTestVisible: false; }
+Group #Nav12Skip { Anchor: (Width: 20, Height: 20); Background: (TexturePath: "CheckSkip.png"); HitTestVisible: false; }
+Group #Nav12Done { Anchor: (Width: 20, Height: 20); Background: (TexturePath: "CheckDone.png"); HitTestVisible: false; }
+Group #Nav12Pending { Anchor: (Width: 20, Height: 20); Background: (TexturePath: "CheckPending.png"); HitTestVisible: false; }
+} } } Group { Anchor: (Height: 4); }
+Button #Nav13 { Anchor: (Height: 52); Background: #223b53;
+Group #Nav13Active { Anchor: (Full: 0); Visible: false; Background: #42494c; HitTestVisible: false; }
+Group #Nav13Inactive { Anchor: (Full: 0); Visible: false; Background: #18293b; HitTestVisible: false; }
+Group #Nav13Flash { Anchor: (Full: 0); Visible: false; Background: #826829; HitTestVisible: false; }
+Group #Nav13Stripe { Anchor: (Left: 0, Top: 0, Bottom: 0, Width: 4); Background: #ffd082; HitTestVisible: false; }
+Group { Anchor: (Full: 0); LayoutMode: Left; HitTestVisible: false;Group { Anchor: (Width: 36); Label  { Anchor: (Height: 52); Style: (FontSize: 13, TextColor: #9fb5c8, RenderBold: false, HorizontalAlignment: Center, VerticalAlignment: Center); Text: "14"; HitTestVisible: false; }
+}
+Group { Anchor: (Width: 173); LayoutMode: Top; Padding: (Top: 4);Label #Nav13Text { Anchor: (Height: 23); Style: (FontSize: 15, TextColor: #f7fafe, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; HitTestVisible: false; }
+Label #Nav13Summary { Anchor: (Height: 21); Style: (FontSize: 13, TextColor: #bbd0e2, RenderBold: false, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; HitTestVisible: false; }
+}
+Group { Anchor: (Width: 34);Group #Nav13Here { Anchor: (Width: 20, Height: 20); Background: (TexturePath: "CheckHere.png"); HitTestVisible: false; }
+Group #Nav13Skip { Anchor: (Width: 20, Height: 20); Background: (TexturePath: "CheckSkip.png"); HitTestVisible: false; }
+Group #Nav13Done { Anchor: (Width: 20, Height: 20); Background: (TexturePath: "CheckDone.png"); HitTestVisible: false; }
+Group #Nav13Pending { Anchor: (Width: 20, Height: 20); Background: (TexturePath: "CheckPending.png"); HitTestVisible: false; }
+} } } Group { Anchor: (Height: 4); }
+Button #Nav14 { Anchor: (Height: 52); Background: #223b53;
+Group #Nav14Active { Anchor: (Full: 0); Visible: false; Background: #42494c; HitTestVisible: false; }
+Group #Nav14Inactive { Anchor: (Full: 0); Visible: false; Background: #18293b; HitTestVisible: false; }
+Group #Nav14Flash { Anchor: (Full: 0); Visible: false; Background: #826829; HitTestVisible: false; }
+Group #Nav14Stripe { Anchor: (Left: 0, Top: 0, Bottom: 0, Width: 4); Background: #ffd082; HitTestVisible: false; }
+Group { Anchor: (Full: 0); LayoutMode: Left; HitTestVisible: false;Group { Anchor: (Width: 36); Label { Anchor: (Height: 52); Style: (FontSize: 13, TextColor: #9fb5c8, RenderBold: false, HorizontalAlignment: Center, VerticalAlignment: Center); Text: "15"; HitTestVisible: false; }
+}
+Group { Anchor: (Width: 173); LayoutMode: Top; Padding: (Top: 4);Label #Nav14Text { Anchor: (Height: 23); Style: (FontSize: 15, TextColor: #f7fafe, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; HitTestVisible: false; }
+Label #Nav14Summary { Anchor: (Height: 21); Style: (FontSize: 13, TextColor: #bbd0e2, RenderBold: false, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; HitTestVisible: false; }
+}
+Group { Anchor: (Width: 34);Group #Nav14Here { Anchor: (Width: 20, Height: 20); Background: (TexturePath: "CheckHere.png"); HitTestVisible: false; }
+Group #Nav14Skip { Anchor: (Width: 20, Height: 20); Background: (TexturePath: "CheckSkip.png"); HitTestVisible: false; }
+Group #Nav14Done { Anchor: (Width: 20, Height: 20); Background: (TexturePath: "CheckDone.png"); HitTestVisible: false; }
+Group #Nav14Pending { Anchor: (Width: 20, Height: 20); Background: (TexturePath: "CheckPending.png"); HitTestVisible: false; }
+} } } Group { Anchor: (Height: 4); }
+
+}
+
+Label  { Anchor: (Height: 32); Style: (FontSize: 12, TextColor: #a4bdd1, RenderBold: false, HorizontalAlignment: Center, VerticalAlignment: Center); Text: "Enter: chat   /   Click to jump   /   Continue confirms"; HitTestVisible: false; }
+} }

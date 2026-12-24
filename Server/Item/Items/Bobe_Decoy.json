@@ -1,0 +1,22 @@
+{
+  "TranslationProperties": {
+    "Name": "Decoy Crystal",
+    "Description": "Right-click the ground to send a copy of yourself forward."
+  },
+  "Icon": "Icons/ItemsGenerated/Veil_Decoy.png",
+  "Model": "Items/Bobe/Veil_Decoy.blockymodel",
+  "Texture": "Items/Bobe/Veil_Decoy.png",
+  "MaxStack": 8,
+  "Interactions": {
+    "Secondary": {
+      "Interactions": [
+        {
+          "Type": "BobeEcho"
+        }
+      ]
+    }
+  },
+  "UsePlayerAnimations": false,
+  "PlayerAnimationsId": "Item",
+  "Scale": 1.1
+}

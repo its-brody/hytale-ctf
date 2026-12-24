@@ -1,0 +1,48 @@
+Group { LayoutMode: Top; Background: #101c2c; Anchor: (Width: 820, Height: 398);
+Group { LayoutMode: Top; Background: (TexturePath: "BobePeak.png"); Anchor: (Height: 104); Padding: (Top: 12);
+Label #Won { Anchor: (Height: 48); Style: (FontSize: 29, TextColor: #ffdc95, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; HitTestVisible: false; }
+Group { LayoutMode: Left; Anchor: (Height: 34); Group { Anchor: (Width: 200); }Label #RedScore { Anchor: (Width: 180, Height: 34); Style: (FontSize: 20, TextColor: #ff9696, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; HitTestVisible: false; }
+Label  { Anchor: (Width: 60, Height: 34); Style: (FontSize: 16, TextColor: #abbbce, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: "VS"; HitTestVisible: false; }
+Label #BlueScore { Anchor: (Width: 180, Height: 34); Style: (FontSize: 20, TextColor: #8dcaff, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; HitTestVisible: false; }
+} }
+Group  { LayoutMode: Left; Anchor: (Height: 50); Group { Anchor: (Width: 24); }
+Label  { Anchor: (Width: 62, Height: 50); Style: (FontSize: 13, TextColor: #86d8ca, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: "RANK"; HitTestVisible: false; }
+Label  { Anchor: (Width: 210, Height: 50); Style: (FontSize: 13, TextColor: #86d8ca, RenderBold: true, VerticalAlignment: Center); Text: "PLAYER"; HitTestVisible: false; }
+Label  { Anchor: (Width: 84, Height: 50); Style: (FontSize: 13, TextColor: #86d8ca, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: "KILLS"; HitTestVisible: false; }
+Label  { Anchor: (Width: 100, Height: 50); Style: (FontSize: 13, TextColor: #86d8ca, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: "ASSISTS"; HitTestVisible: false; }
+Label  { Anchor: (Width: 94, Height: 50); Style: (FontSize: 13, TextColor: #86d8ca, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: "DEATHS"; HitTestVisible: false; }
+Label  { Anchor: (Width: 120, Height: 50); Style: (FontSize: 13, TextColor: #86d8ca, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: "CAPTURES"; HitTestVisible: false; }
+Label  { Anchor: (Width: 102, Height: 50); Style: (FontSize: 13, TextColor: #86d8ca, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: "POINTS"; HitTestVisible: false; }
+}
+Group { Anchor: (Height: 50); Group #Row0 { LayoutMode: Left; Anchor: (Full: 0); Group { Anchor: (Width: 24); }
+Label #Cell0x0 { Anchor: (Width: 62, Height: 50); Style: (FontSize: 17, TextColor: #ffcf74, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; HitTestVisible: false; }
+Group { Anchor: (Width: 210, Height: 50); Label #Cell0x1 { Anchor: (Width: 210, Height: 50); Style: (FontSize: 17, TextColor: #ff9292, RenderBold: true, VerticalAlignment: Center); Text: ""; HitTestVisible: false; }
+Label #Cell0x1Blue { Anchor: (Width: 210, Height: 50); Style: (FontSize: 17, TextColor: #86c5ff, RenderBold: true, VerticalAlignment: Center); Text: ""; HitTestVisible: false; } }
+Label #Cell0x2 { Anchor: (Width: 84, Height: 50); Style: (FontSize: 17, TextColor: #edf4fc, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; HitTestVisible: false; }
+Label #Cell0x3 { Anchor: (Width: 100, Height: 50); Style: (FontSize: 17, TextColor: #edf4fc, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; HitTestVisible: false; }
+Label #Cell0x4 { Anchor: (Width: 94, Height: 50); Style: (FontSize: 17, TextColor: #edf4fc, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; HitTestVisible: false; }
+Label #Cell0x5 { Anchor: (Width: 120, Height: 50); Style: (FontSize: 17, TextColor: #edf4fc, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; HitTestVisible: false; }
+Label #Cell0x6 { Anchor: (Width: 102, Height: 50); Style: (FontSize: 17, TextColor: #ffda90, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; HitTestVisible: false; }
+} }
+Group { Anchor: (Height: 50); Group #Row1 { LayoutMode: Left; Anchor: (Full: 0); Group { Anchor: (Width: 24); }
+Label #Cell1x0 { Anchor: (Width: 62, Height: 50); Style: (FontSize: 17, TextColor: #c9dbef, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; HitTestVisible: false; }
+Group { Anchor: (Width: 210, Height: 50); Label #Cell1x1 { Anchor: (Width: 210, Height: 50); Style: (FontSize: 17, TextColor: #ff9292, RenderBold: true, VerticalAlignment: Center); Text: ""; HitTestVisible: false; }
+Label #Cell1x1Blue { Anchor: (Width: 210, Height: 50); Style: (FontSize: 17, TextColor: #86c5ff, RenderBold: true, VerticalAlignment: Center); Text: ""; HitTestVisible: false; } }
+Label #Cell1x2 { Anchor: (Width: 84, Height: 50); Style: (FontSize: 17, TextColor: #edf4fc, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; HitTestVisible: false; }
+Label #Cell1x3 { Anchor: (Width: 100, Height: 50); Style: (FontSize: 17, TextColor: #edf4fc, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; HitTestVisible: false; }
+Label #Cell1x4 { Anchor: (Width: 94, Height: 50); Style: (FontSize: 17, TextColor: #edf4fc, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; HitTestVisible: false; }
+Label #Cell1x5 { Anchor: (Width: 120, Height: 50); Style: (FontSize: 17, TextColor: #edf4fc, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; HitTestVisible: false; }
+Label #Cell1x6 { Anchor: (Width: 102, Height: 50); Style: (FontSize: 17, TextColor: #ffda90, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; HitTestVisible: false; }
+} }
+Group { Anchor: (Height: 50); Group #Row2 { LayoutMode: Left; Anchor: (Full: 0); Group { Anchor: (Width: 24); }
+Label #Cell2x0 { Anchor: (Width: 62, Height: 50); Style: (FontSize: 17, TextColor: #e3ad8a, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; HitTestVisible: false; }
+Group { Anchor: (Width: 210, Height: 50); Label #Cell2x1 { Anchor: (Width: 210, Height: 50); Style: (FontSize: 17, TextColor: #ff9292, RenderBold: true, VerticalAlignment: Center); Text: ""; HitTestVisible: false; }
+Label #Cell2x1Blue { Anchor: (Width: 210, Height: 50); Style: (FontSize: 17, TextColor: #86c5ff, RenderBold: true, VerticalAlignment: Center); Text: ""; HitTestVisible: false; } }
+Label #Cell2x2 { Anchor: (Width: 84, Height: 50); Style: (FontSize: 17, TextColor: #edf4fc, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; HitTestVisible: false; }
+Label #Cell2x3 { Anchor: (Width: 100, Height: 50); Style: (FontSize: 17, TextColor: #edf4fc, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; HitTestVisible: false; }
+Label #Cell2x4 { Anchor: (Width: 94, Height: 50); Style: (FontSize: 17, TextColor: #edf4fc, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; HitTestVisible: false; }
+Label #Cell2x5 { Anchor: (Width: 120, Height: 50); Style: (FontSize: 17, TextColor: #edf4fc, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; HitTestVisible: false; }
+Label #Cell2x6 { Anchor: (Width: 102, Height: 50); Style: (FontSize: 17, TextColor: #ffda90, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: ""; HitTestVisible: false; }
+} }
+Label  { Anchor: (Height: 64); Style: (FontSize: 14, TextColor: #a6bcd2, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center); Text: "Esc to close    •    Open Results in /ctf for all players"; HitTestVisible: false; }
+}
